@@ -20,6 +20,15 @@ body.light-mode .service-index { color: #076a7a; }
 body.light-mode .service-offer .service-link { color: #056773; }
 .service-link span { float: right; }
 .services-scope-note { max-width: 760px; margin: 18px auto 0; text-align: center; font-size: .95rem; }
+.website-price { font-size: 3.6rem; font-weight: 850; line-height: 1.2; letter-spacing: -2px; margin: 25px 0; }
+.website-price span { display: block; font-size: 1rem; font-weight: 600; letter-spacing: 0; margin-top: 8px; }
+.services-table-wrap { overflow-x: auto; border: 1px solid var(--ghostline-border); border-radius: 12px; }
+.services-rates { width: 100%; min-width: 620px; border-collapse: collapse; }
+.services-rates caption { caption-side: top; padding: 18px 22px; color: inherit; font-weight: 700; }
+.services-rates th, .services-rates td { padding: 20px 22px; text-align: left; vertical-align: top; border-top: 1px solid var(--ghostline-border); }
+.services-rates thead { background: #169eaa12; }
+.services-rates th:first-child { width: 28%; }
+.services-rates td:last-child { white-space: nowrap; font-weight: 700; }
 .services-process { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; padding: 0; margin: 48px 0 0; list-style: none; }
 .services-process li { border-top: 2px solid var(--ghostline-border); padding-top: 22px; }
 .services-process h3 { margin-top: 18px; font-size: 1.2rem; }
