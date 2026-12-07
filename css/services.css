@@ -22,13 +22,24 @@ body.light-mode .service-offer .service-link { color: #056773; }
 .services-scope-note { max-width: 760px; margin: 18px auto 0; text-align: center; font-size: .95rem; }
 .website-price { font-size: 3.6rem; font-weight: 850; line-height: 1.2; letter-spacing: -2px; margin: 25px 0; }
 .website-price span { display: block; font-size: 1rem; font-weight: 600; letter-spacing: 0; margin-top: 8px; }
-.services-table-wrap { overflow-x: auto; border: 1px solid var(--ghostline-border); border-radius: 12px; }
-.services-rates { width: 100%; min-width: 620px; border-collapse: collapse; }
-.services-rates caption { caption-side: top; padding: 18px 22px; color: inherit; font-weight: 700; }
-.services-rates th, .services-rates td { padding: 20px 22px; text-align: left; vertical-align: top; border-top: 1px solid var(--ghostline-border); }
+.services-table-wrap { margin-top: 36px; overflow-x: auto; border: 1px solid var(--ghostline-border); border-radius: 14px; background: rgba(6, 24, 44, .22); }
+body.light-mode .services-table-wrap { background: rgba(255, 255, 255, .7); }
+.services-rates { width: 100%; min-width: 700px; border-collapse: collapse; line-height: 1.7; }
+.services-rates caption { caption-side: top; padding: 24px 30px; color: inherit; font-weight: 700; }
+.services-rates th, .services-rates td { padding: 30px; text-align: left; vertical-align: top; border-top: 1px solid var(--ghostline-border); }
+.services-rates thead th { padding-top: 20px; padding-bottom: 20px; font-size: .85rem; letter-spacing: .04em; }
+.services-rates tbody tr:nth-child(even) { background: rgba(54, 217, 220, .045); }
+.services-rates tbody th { font-size: 1.05rem; line-height: 1.55; }
+.services-rates td:nth-child(2) { color: var(--ghostline-muted); }
+body.light-mode .services-rates td:nth-child(2) { color: #40596b; }
 .services-rates thead { background: #169eaa12; }
-.services-rates th:first-child { width: 28%; }
-.services-rates td:last-child { white-space: nowrap; font-weight: 700; }
+.services-rates th:first-child { width: 27%; }
+.services-rates th:last-child { width: 20%; }
+.services-rates td:last-child { white-space: nowrap; font-weight: 750; color: #81ebe8; }
+body.light-mode .services-rates td:last-child { color: #076a7a; }
+#programming-support > .container > .lead { max-width: 850px; }
+#programming-support > .container > p.mt-4 { margin-top: 32px !important; max-width: 920px; }
+#programming-support > .container > .btn { margin-top: 10px; }
 .services-process { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; padding: 0; margin: 48px 0 0; list-style: none; }
 .services-process li { border-top: 2px solid var(--ghostline-border); padding-top: 22px; }
 .services-process h3 { margin-top: 18px; font-size: 1.2rem; }
@@ -60,4 +71,18 @@ section[id] { scroll-margin-top: 105px; }
   html { scroll-behavior: auto; }
   .ghostline-card, a { transition: none; }
   .ghostline-card:hover { transform: none; }
+}
+
+/* Keep each rate together with its service on narrow screens. */
+@media (max-width: 767.98px) {
+  .services-table-wrap { overflow: visible; }
+  .services-rates { min-width: 0; display: block; }
+  .services-rates caption { display: block; padding: 22px; }
+  .services-rates thead { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .services-rates tbody { display: block; }
+  .services-rates tbody tr { display: grid; grid-template-columns: minmax(0, 1fr); padding: 24px 22px; gap: 14px; border-top: 1px solid var(--ghostline-border); }
+  .services-rates tbody th, .services-rates tbody td { display: block; width: auto; padding: 0; border: 0; }
+  .services-rates tbody th { font-size: 1.15rem; }
+  .services-rates td:last-child { white-space: normal; padding-top: 4px; font-size: 1.1rem; }
+  .services-rates td:last-child::before { content: "USD · "; font-size: .8rem; font-weight: 500; }
 }
