@@ -28,7 +28,8 @@ body.light-mode .services-table-wrap { background: rgba(255, 255, 255, .7); }
 .services-rates caption { caption-side: top; padding: 24px 30px; color: inherit; font-weight: 700; }
 .services-rates th, .services-rates td { padding: 30px; text-align: left; vertical-align: top; border-top: 1px solid var(--ghostline-border); }
 .services-rates thead th { padding-top: 20px; padding-bottom: 20px; font-size: .85rem; letter-spacing: .04em; }
-.services-rates tbody tr:nth-child(even) { background: rgba(54, 217, 220, .045); }
+.services-rates tbody tr { background: rgba(54, 217, 220, .07); }
+body.light-mode .services-rates tbody tr { background: #e7f2f6; }
 .services-rates tbody th { font-size: 1.05rem; line-height: 1.55; }
 .services-rates td:nth-child(2) { color: var(--ghostline-muted); }
 body.light-mode .services-rates td:nth-child(2) { color: #40596b; }
