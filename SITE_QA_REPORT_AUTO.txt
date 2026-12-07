@@ -1,5 +1,5 @@
 Ghostline Website Automated QA Report
-Generated: 2026-11-22 21:25:59 UTC
+Generated: 2026-12-07 23:15:39 UTC
 
 === EXISTING HTML LOCAL-LINK / ENCODING AUDIT ===
 Ghostline website QA
@@ -12,9 +12,9 @@ MISSING   /home/runner/work/ghostline-tech/ghostline-tech/crypt.html  -> video/g
 site-qa.ps1 exit code: 1
 
 === COMPREHENSIVE REPOSITORY / ASSET AUDIT ===
-Repository files checked: 105
-Root HTML pages: 26
-Sitemap/public pages: 22
+Repository files checked: 107
+Root HTML pages: 27
+Sitemap/public pages: 23
 Media files: 40
 
 --- PUBLIC / LEGACY PAGE INVENTORY ---
@@ -36,6 +36,7 @@ Public pages from sitemap:
   KEEP  index.html
   KEEP  labs.html
   KEEP  load-board.html
+  KEEP  services.html
   KEEP  software-development.html
   KEEP  software.html
   KEEP  war-of-the-damned-development-log.html
@@ -58,7 +59,8 @@ Root HTML not in sitemap (review as legacy/private utility):
 
 --- CSS / JS USAGE ---
   REVIEW-UNREFERENCED: css/calculator.css refs=[]
-  KEEP: css/styles.css refs=['academic-archive.html', 'arizona-paranormal.html', 'boston-ripper.html', 'broker-operations.html', 'choicemaker.html', 'company.html', 'construction-ops.html', 'contact.html', 'crypt.html', 'development-log.html', 'fleettrack-development-log.html', 'ghostline-chess-development-log.html', 'ghostline-chess.html', 'haunted-echoes.html', 'index.html', 'labs.html', 'load-board-demo.html', 'load-board.html', 'software-development.html', 'software.html', 'thankyou.html', 'war-of-the-damned-development-log.html', 'war-of-the-damned.html', 'witchfinder-salem.html']
+  KEEP: css/services.css refs=['services.html']
+  KEEP: css/styles.css refs=['academic-archive.html', 'arizona-paranormal.html', 'boston-ripper.html', 'broker-operations.html', 'choicemaker.html', 'company.html', 'construction-ops.html', 'contact.html', 'crypt.html', 'development-log.html', 'fleettrack-development-log.html', 'ghostline-chess-development-log.html', 'ghostline-chess.html', 'haunted-echoes.html', 'index.html', 'labs.html', 'load-board-demo.html', 'load-board.html', 'services.html', 'software-development.html', 'software.html', 'thankyou.html', 'war-of-the-damned-development-log.html', 'war-of-the-damned.html', 'witchfinder-salem.html']
   REVIEW-UNREFERENCED: js/calculator.js refs=[]
   REVIEW-UNREFERENCED: js/copyright.js refs=[]
   REVIEW-UNREFERENCED: js/mycode.js refs=[]
