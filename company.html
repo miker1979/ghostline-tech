@@ -1,1664 +1,576 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0">
-
+      name="description"
+      content="Learn how Ghostline Technology LLC approaches custom software, website development, operational workflows, and practical technology solutions from Arizona."
+    />
+    <title>Company | Ghostline Technology LLC</title>
+    <meta property="og:title" content="About Ghostline Technology LLC" />
     <meta
-        name="description"
-        content="Learn about Ghostline Technology LLC, its company structure, commercial divisions, development philosophy, founder, and current direction.">
-
-    <title>
-        Company | Ghostline Technology LLC
-    </title>
-
-    <!-- Bootstrap 4 -->
-    <link
-        rel="stylesheet"
-        href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css">
-
-    <!-- Ghostline Technology stylesheet -->
-    <link
-        rel="stylesheet"
-        href="css/styles.css">
-</head>
-
-<body class="light-mode">
-
-    <!-- =====================================================
-         NAVIGATION
-         ===================================================== -->
-
-    <nav class="navbar navbar-expand-lg navbar-dark ghostline-navbar sticky-top">
-    <div class="container">
-        <a class="navbar-brand d-flex align-items-center" href="index.html">
-            <img src="images/company_logo.png" alt="" class="nav-logo mr-2">
+      property="og:description"
+      content="Practical software engineering, thoughtful design, and technology built around real-world operations."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ghostlinetech.com/company.html" />
+    <meta
+      property="og:image"
+      content="https://ghostlinetech.com/images/ghostline-social-preview-v2.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:image"
+      content="https://ghostlinetech.com/images/ghostline-social-preview-v2.png"
+    />
+    <link rel="stylesheet" href="css/tailwind-output.css" />
+    <link rel="stylesheet" href="css/business-theme.css" />
+    <script>
+      try {
+        const saved = localStorage.getItem("ghostlineBusinessTheme");
+        const dark =
+          saved === "dark" ||
+          (saved === null &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.classList.toggle("business-dark", dark);
+      } catch (error) {
+        // Continue with the default theme if browser storage is unavailable.
+      }
+    </script>
+  </head>
+  <body class="business-page min-h-screen">
+    <!-- SHARED BUSINESS NAVIGATION -->
+    <header class="sticky top-0 z-50 border-b border-blue-300/20 bg-[#101f34]">
+      <nav class="mx-auto max-w-7xl px-6" aria-label="Main navigation">
+        <div class="flex min-h-24 items-center justify-between gap-4">
+          <a href="index.html" class="flex items-center gap-3">
+            <img
+              src="images/company_logo.png"
+              alt=""
+              class="h-14 w-14 rounded-lg object-cover"
+            />
             <span>
-                <span class="brand-primary">GHOSTLINE TECH</span>
-                <span class="brand-secondary">GHOSTLINE TECHNOLOGY LLC</span>
+              <span
+                class="block text-sm font-extrabold tracking-wide text-slate-100 sm:text-base sm:tracking-widest"
+                >GHOSTLINE TECH</span
+              >
+              <span class="hidden text-xs tracking-wider text-blue-200 sm:block"
+                >GHOSTLINE TECHNOLOGY LLC</span
+              >
             </span>
-        </a>
-
-        <button
-            class="navbar-toggler"
-            type="button"
-            data-toggle="collapse"
-            data-target="#mainNavigation"
-            aria-controls="mainNavigation"
-            aria-expanded="false"
-            aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-
-        <div class="collapse navbar-collapse" id="mainNavigation">
-            <ul class="navbar-nav ml-auto align-items-lg-center">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="software.html">Software</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="haunted-echoes.html">Ghostline Interactive</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="labs.html">Labs</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="development-log.html">Dev Log</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link active" href="company.html" aria-current="page">Company</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="contact.html">Contact</a>
-                    </li>
-                <li class="nav-item ml-lg-2">
-                    <button
-                        id="darkModeToggle"
-                        class="btn btn-sm btn-outline-info theme-button"
-                        type="button"
-                        aria-pressed="false">
-                        Dark Mode
-                    </button>
-                </li>
-            </ul>
+          </a>
+          <div class="hidden items-center gap-6 lg:flex">
+            <a
+              href="index.html"
+              class="text-sm font-semibold text-slate-200 hover:text-blue-300"
+              >Home</a
+            >
+            <a
+              href="services.html"
+              class="text-sm font-semibold text-slate-200 hover:text-blue-300"
+              >Services</a
+            >
+            <a
+              href="software.html"
+              class="text-sm font-semibold text-slate-200 hover:text-blue-300"
+              >Software</a
+            >
+            <a
+              href="company.html"
+              aria-current="page"
+              class="text-sm font-semibold text-blue-300"
+              >Company</a
+            >
+            <a
+              href="contact.html"
+              class="text-sm font-semibold text-slate-200 hover:text-blue-300"
+              >Contact</a
+            >
+          </div>
+          <div class="flex items-center gap-2 sm:gap-3">
+            <button
+              id="themeToggle"
+              type="button"
+              aria-pressed="false"
+              class="rounded-lg border border-blue-400/50 px-2 py-2 text-xs font-semibold text-blue-200 hover:bg-blue-400/10 sm:px-3 sm:text-sm"
+            >
+              Dark Mode
+            </button>
+            <button
+              id="mobileMenuToggle"
+              type="button"
+              aria-label="Open navigation menu"
+              aria-controls="mobileMenu"
+              aria-expanded="false"
+              class="rounded-lg border border-blue-400/50 p-3 text-blue-200 hover:bg-blue-400/10 lg:hidden"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="h-5 w-5"
+                aria-hidden="true"
+              >
+                <path d="M4 6h16M4 12h16M4 18h16" />
+              </svg>
+            </button>
+          </div>
         </div>
-    </div>
-</nav>
+        <div
+          id="mobileMenu"
+          class="hidden border-t border-blue-300/20 pb-5 pt-3 lg:hidden"
+        >
+          <div class="flex flex-col gap-1">
+            <a
+              href="index.html"
+              class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10"
+              >Home</a
+            >
+            <a
+              href="services.html"
+              class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10"
+              >Services</a
+            >
+            <a
+              href="software.html"
+              class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10"
+              >Software</a
+            >
+            <a
+              href="company.html"
+              aria-current="page"
+              class="rounded-lg bg-blue-400/10 px-4 py-3 font-semibold text-blue-300"
+              >Company</a
+            >
+            <a
+              href="contact.html"
+              class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10"
+              >Contact</a
+            >
+          </div>
+        </div>
+      </nav>
+    </header>
 
+    <main class="tech-grid">
+      <!-- COMPANY HERO -->
+      <section
+        class="mx-auto grid max-w-7xl items-center gap-12 px-6 py-20 lg:grid-cols-2 lg:py-28"
+      >
+        <div>
+          <p class="theme-accent mb-5 text-sm font-extrabold tracking-[0.22em]">
+            ABOUT GHOSTLINE TECHNOLOGY
+          </p>
+          <h1
+            class="mb-7 text-4xl font-black leading-tight tracking-tight sm:text-5xl lg:text-6xl"
+          >
+            Built around the way
+            <span class="theme-accent">people actually work.</span>
+          </h1>
+          <p
+            class="mb-6 max-w-xl text-lg leading-relaxed"
+            style="color: var(--text-muted)"
+          >
+            Ghostline Technology LLC is an Arizona technology company focused on
+            custom business software, modern websites, and thoughtful digital
+            solutions.
+          </p>
+          <p
+            class="mb-8 max-w-xl leading-relaxed"
+            style="color: var(--text-muted)"
+          >
+            Our work begins by understanding the people, information, equipment,
+            and decisions behind a real process—then designing technology that
+            serves that process.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a
+              href="services.html"
+              class="rounded-lg bg-[#2469c8] px-6 py-4 font-bold text-white shadow-lg transition hover:bg-[#174d9c]"
+              >Explore Services</a
+            >
+            <a
+              href="contact.html"
+              class="rounded-lg border-2 border-[#2469c8] px-6 py-4 font-bold transition hover:bg-blue-500/10"
+              >Discuss a Project</a
+            >
+          </div>
+        </div>
+        <div class="glass-panel rounded-3xl p-6 shadow-2xl shadow-slate-900/20">
+          <div
+            class="mb-5 flex items-center justify-between gap-3 border-b pb-4"
+            style="border-color: var(--panel-border)"
+          >
+            <span class="theme-accent text-xs font-extrabold tracking-widest"
+              >OUR FOUNDATION</span
+            >
+            <span
+              class="rounded-full border border-blue-500/30 px-3 py-1 text-xs font-semibold"
+              >Arizona, USA</span
+            >
+          </div>
+          <img
+            src="images/company_logo.png"
+            alt="Ghostline Technology LLC logo"
+            class="mx-auto w-full max-w-sm rounded-2xl shadow-xl"
+          />
+          <p
+            class="mt-6 text-center text-sm font-semibold tracking-wider"
+            style="color: var(--text-muted)"
+          >
+            PRACTICAL THINKING · PRECISE ENGINEERING
+          </p>
+        </div>
+      </section>
 
-    <main>
+      <!-- PURPOSE -->
+      <section
+        class="mx-auto max-w-7xl px-6 pb-24"
+        aria-labelledby="purpose-heading"
+      >
+        <p class="theme-accent mb-3 text-sm font-extrabold tracking-widest">
+          OUR PURPOSE
+        </p>
+        <h2
+          id="purpose-heading"
+          class="mb-5 max-w-4xl text-4xl font-black tracking-tight md:text-5xl"
+        >
+          Technology should solve
+          <span class="theme-accent">understandable problems.</span>
+        </h2>
+        <p
+          class="mb-10 max-w-3xl text-lg leading-relaxed"
+          style="color: var(--text-muted)"
+        >
+          The best systems are informed by the work they support. Ghostline
+          emphasizes practical foundations, clear organization, and disciplined
+          growth.
+        </p>
+        <div class="grid gap-6 md:grid-cols-3">
+          <article class="glass-panel rounded-2xl p-8">
+            <span
+              class="theme-accent mb-5 block text-sm font-black tracking-widest"
+              >01 / PRACTICAL</span
+            >
+            <h3 class="mb-3 text-2xl font-bold">Real workflows first</h3>
+            <p class="leading-relaxed" style="color: var(--text-muted)">
+              Understand operational responsibilities and pain points before
+              deciding what technology to build.
+            </p>
+          </article>
+          <article class="glass-panel rounded-2xl p-8">
+            <span
+              class="theme-accent mb-5 block text-sm font-black tracking-widest"
+              >02 / CLEAR</span
+            >
+            <h3 class="mb-3 text-2xl font-bold">Organized by design</h3>
+            <p class="leading-relaxed" style="color: var(--text-muted)">
+              Give data, rules, responsibilities, and decisions a clear place in
+              the system.
+            </p>
+          </article>
+          <article class="glass-panel rounded-2xl p-8">
+            <span
+              class="theme-accent mb-5 block text-sm font-black tracking-widest"
+              >03 / DISCIPLINED</span
+            >
+            <h3 class="mb-3 text-2xl font-bold">Built to evolve</h3>
+            <p class="leading-relaxed" style="color: var(--text-muted)">
+              Start at a manageable scale, test the foundation, then improve
+              through feedback and demonstrated value.
+            </p>
+          </article>
+        </div>
+      </section>
 
-        <!-- =================================================
-             COMPANY HERO
-             ================================================= -->
-
-        <section class="hero-section">
-
-            <div class="container">
-
-                <div class="row align-items-center">
-
-                    <!-- Hero content -->
-                    <div class="col-lg-7 hero-content">
-
-                        <p class="section-label">
-                            Arizona Technology Company
-                        </p>
-
-                        <h1 class="hero-title">
-
-                            Ghostline Technology
-
-                            <span class="accent-text">
-                                LLC
-                            </span>
-
-                        </h1>
-
-                        <p class="lead mt-4 mb-3">
-
-                            Practical systems, original experiences, and a
-                            disciplined path from idea to product.
-
-                        </p>
-
-                        <p class="text-muted-custom mb-4">
-
-                            Ghostline Technology LLC is the parent company
-                            behind Ghostline Software, Ghostline Interactive,
-                            and Ghostline Labs.
-
-                        </p>
-
-                        <p class="text-muted-custom mb-4">
-
-                            The company is being built around operational
-                            experience, software development, systems planning,
-                            interactive storytelling, and the belief that
-                            technology should solve understandable problems.
-
-                        </p>
-
-                        <div class="mb-4">
-
-                            <a
-                                href="#company-structure"
-                                class="btn btn-ghostline btn-lg mr-2 mb-2">
-
-                                Explore the Company
-
-                            </a>
-
-                                                        <a
-                                href="software-development.html"
-                                class="btn btn-ghostline-outline btn-lg mr-2 mb-2">
-
-                                View Software Development Services
-
-                            </a>
-
-                            <a
-                                href="contact.html"
-                                class="btn btn-ghostline-outline btn-lg mb-2">
-
-                                Contact Ghostline Tech
-
-                            </a>
-
-                        </div>
-
-                        <div>
-
-                            <span class="product-tag">
-                                Software Development
-                            </span>
-
-                            <span class="product-tag">
-                                Interactive Entertainment
-                            </span>
-
-                            <span class="product-tag">
-                                Research and Prototyping
-                            </span>
-
-                            <span class="product-tag">
-                                Systems Design
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Company logo -->
-                    <div class="col-lg-5 hero-image-container">
-
-                        <img
-                            src="images/company_logo.png"
-                            alt="Ghostline Technology LLC logo"
-                            class="hero-logo">
-
-                    </div>
-
-                </div>
-
+      <!-- EXPERTISE -->
+      <section
+        class="mx-auto max-w-7xl px-6 pb-24"
+        aria-labelledby="expertise-heading"
+      >
+        <div class="mb-10 max-w-3xl">
+          <p class="theme-accent mb-3 text-sm font-extrabold tracking-widest">
+            OUR FOCUS
+          </p>
+          <h2
+            id="expertise-heading"
+            class="mb-5 text-4xl font-black md:text-5xl"
+          >
+            Engineering for
+            <span class="theme-accent">real business needs.</span>
+          </h2>
+          <p class="text-lg leading-relaxed" style="color: var(--text-muted)">
+            Our development interests combine practical operational experience
+            with software engineering, modern interfaces, and accessible web
+            design.
+          </p>
+        </div>
+        <div class="grid gap-6 md:grid-cols-2">
+          <article class="glass-panel rounded-2xl p-8">
+            <div
+              class="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-[#2469c8] text-lg font-bold text-white"
+              aria-hidden="true"
+            >
+              &lt;/&gt;
             </div>
-
-        </section>
-
-
-        <!-- =================================================
-             COMPANY PURPOSE
-             ================================================= -->
-
-        <section class="section-padding">
-
-            <div class="container">
-
-                <div class="text-center mb-5">
-
-                    <p class="section-label">
-                        Company Purpose
-                    </p>
-
-                    <h2 class="section-title">
-
-                        Build technology around the way people
-
-                        <span class="accent-text">
-                            actually work.
-                        </span>
-
-                    </h2>
-
-                    <p
-                        class="lead mx-auto"
-                        style="max-width: 900px;">
-
-                        Ghostline Technology develops projects by first
-                        understanding the people, responsibilities,
-                        information, equipment, decisions, and challenges
-                        involved in the real workflow.
-
-                    </p>
-
-                </div>
-
-                <div class="row">
-
-                    <!-- Practical -->
-                    <div class="col-md-4 mb-4">
-
-                        <article class="ghostline-card h-100">
-
-                            <span class="branch-code">
-                                REAL
-                            </span>
-
-                            <h3>
-                                Practical Foundations
-                            </h3>
-
-                            <p class="text-muted-custom mb-0">
-
-                                Product ideas are shaped by real operational
-                                experience rather than features added only
-                                because they are technically possible.
-
-                            </p>
-
-                        </article>
-
-                    </div>
-
-                    <!-- Organized -->
-                    <div class="col-md-4 mb-4">
-
-                        <article class="ghostline-card h-100">
-
-                            <span class="branch-code">
-                                CLEAR
-                            </span>
-
-                            <h3>
-                                Clear Organization
-                            </h3>
-
-                            <p class="text-muted-custom mb-0">
-
-                                Information, responsibilities, projects, and
-                                products should have an understandable place
-                                within the larger company.
-
-                            </p>
-
-                        </article>
-
-                    </div>
-
-                    <!-- Growth -->
-                    <div class="col-md-4 mb-4">
-
-                        <article class="ghostline-card h-100">
-
-                            <span class="branch-code">
-                                GROW
-                            </span>
-
-                            <h3>
-                                Disciplined Growth
-                            </h3>
-
-                            <p class="text-muted-custom mb-0">
-
-                                Projects begin at a manageable scale and grow
-                                through research, testing, refinement, and
-                                demonstrated value.
-
-                            </p>
-
-                        </article>
-
-                    </div>
-
-                </div>
-
+            <h3 class="mb-3 text-2xl font-bold">Custom software development</h3>
+            <p class="mb-5 leading-relaxed" style="color: var(--text-muted)">
+              Purpose-built applications that organize business records,
+              simplify tasks, and support day-to-day operations.
+            </p>
+            <a
+              href="software-development.html"
+              class="theme-accent font-bold hover:underline"
+              >Explore software services &rarr;</a
+            >
+          </article>
+          <article class="glass-panel rounded-2xl p-8">
+            <div
+              class="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-[#2469c8] text-white"
+              aria-hidden="true"
+            >
+              <svg
+                width="25"
+                height="25"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path d="M2 12h20" />
+                <path
+                  d="M12 2c3 3 4 6 4 10s-1 7-4 10c-3-3-4-6-4-10s1-7 4-10z"
+                />
+              </svg>
             </div>
-
-        </section>
-
-
-        <!-- =================================================
-             COMPANY STRUCTURE
-             ================================================= -->
-
-        <section
-            id="company-structure"
-            class="section-padding section-dark">
-
-            <div class="container">
-
-                <div class="text-center mb-5">
-
-                    <p class="section-label">
-                        Company Structure
-                    </p>
-
-                    <h2 class="section-title">
-
-                        One company with
-
-                        <span class="accent-text">
-                            focused branches.
-                        </span>
-
-                    </h2>
-
-                    <p
-                        class="lead mx-auto"
-                        style="max-width: 850px;">
-
-                        Each branch has a specific role while sharing the
-                        leadership, technology, brand management, and business
-                        foundation provided by Ghostline Technology LLC.
-
-                    </p>
-
-                </div>
-
-                <div class="organization-chart">
-
-                    <!-- Parent company -->
-                    <div class="parent-company-box">
-                        Ghostline Technology LLC
-                    </div>
-
-                    <!-- Branches -->
-                    <div class="row organization-branches">
-
-                        <!-- Software -->
-                        <div class="col-lg-4 organization-branch mb-4">
-
-                            <article class="ghostline-card h-100">
-
-                                <span class="branch-code">
-                                    SW
-                                </span>
-
-                                <h3>
-                                    Ghostline Software
-                                </h3>
-
-                                <p class="text-muted-custom">
-
-                                    Commercial software focused on operations,
-                                    construction, transportation, logistics,
-                                    fleet management, freight, and internal
-                                    business workflows.
-
-                                </p>
-
-                                <a href="software.html">
-                                    Explore Ghostline Software &rarr;
-                                </a>
-
-                            </article>
-
-                        </div>
-
-                        <!-- Haunted Echoes -->
-                        <div class="col-lg-4 organization-branch mb-4">
-
-                            <article class="ghostline-card h-100">
-
-                                <span class="branch-code">
-                                    HES
-                                </span>
-
-                                <h3>
-                                    Ghostline Interactive
-                                </h3>
-
-                                <p class="text-muted-custom">
-
-                                    Original games focused on mystery, horror,
-                                    folklore, exploration, historical settings,
-                                    simulation, and meaningful player choices.
-
-                                </p>
-
-                                <a href="haunted-echoes.html">
-                                    Visit Ghostline Interactive &rarr;
-                                </a>
-
-                            </article>
-
-                        </div>
-
-                        <!-- Labs -->
-                        <div class="col-lg-4 organization-branch mb-4">
-
-                            <article class="ghostline-card h-100">
-
-                                <span class="branch-code">
-                                    LAB
-                                </span>
-
-                                <h3>
-                                    Ghostline Labs
-                                </h3>
-
-                                <p class="text-muted-custom">
-
-                                    An incubator for research, prototypes,
-                                    coursework, technical experiments, early
-                                    concepts, and projects not yet ready for a
-                                    commercial division.
-
-                                </p>
-
-                                <a href="labs.html">
-                                    Explore Ghostline Labs &rarr;
-                                </a>
-
-                            </article>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
+            <h3 class="mb-3 text-2xl font-bold">
+              Website design & modernization
+            </h3>
+            <p class="mb-5 leading-relaxed" style="color: var(--text-muted)">
+              Responsive business websites, refreshed layouts, and practical
+              improvements to usability and accessibility.
+            </p>
+            <a
+              href="services.html"
+              class="theme-accent font-bold hover:underline"
+              >See web services &rarr;</a
+            >
+          </article>
+          <article class="glass-panel rounded-2xl p-8">
+            <div
+              class="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-[#2469c8] text-xl font-bold text-white"
+              aria-hidden="true"
+            >
+              ↗
             </div>
-
-        </section>
-
-
-        <!-- =================================================
-             CURRENT PRODUCTS
-             ================================================= -->
-
-        <section class="section-padding">
-
-            <div class="container">
-
-                <div class="row align-items-end mb-5">
-
-                    <div class="col-lg-7">
-
-                        <p class="section-label">
-                            Current Product Direction
-                        </p>
-
-                        <h2 class="section-title">
-
-                            Focused products built around defined
-
-                            <span class="accent-text">
-                                responsibilities.
-                            </span>
-
-                        </h2>
-
-                    </div>
-
-                    <div class="col-lg-5">
-
-                        <p class="lead mb-0">
-
-                            Ghostline projects are separated by purpose so
-                            commercial products, prototypes, and entertainment
-                            projects are represented accurately.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="row">
-
-                    <!-- Construction Ops -->
-                    <div class="col-lg-4 mb-4">
-
-                        <article class="ghostline-card d-flex flex-column h-100">
-
-                            <span class="product-tag">
-                                Active Development
-                            </span>
-
-                            <h3 class="mt-3">
-                                Ghostline Construction Ops
-                            </h3>
-
-                            <p class="text-muted-custom">
-
-                                Operations-management software for construction
-                                companies, contractors, barrier operations, and
-                                field-service organizations.
-
-                            </p>
-
-                            <a
-                                href="construction-ops.html"
-                                class="btn btn-ghostline mt-auto">
-
-                                Explore Construction Ops
-
-                            </a>
-
-                        </article>
-
-                    </div>
-
-                    <!-- Load Board -->
-                    <div class="col-lg-4 mb-4">
-
-                        <article class="ghostline-card d-flex flex-column h-100">
-
-                            <span class="product-tag">
-                                In Development
-                            </span>
-
-                            <h3 class="mt-3">
-                                Ghostline Load Board
-                            </h3>
-
-                            <p class="text-muted-custom">
-
-                                A freight marketplace concept focused on
-                                clearer load information, practical matching,
-                                scheduling, lane comparisons, and cost
-                                awareness.
-
-                            </p>
-
-                            <a
-                                href="load-board.html"
-                                class="btn btn-ghostline mt-auto">
-
-                                Explore Load Board
-
-                            </a>
-
-                        </article>
-
-                    </div>
-
-                    <!-- Broker Operations -->
-                    <div class="col-lg-4 mb-4">
-
-                        <article class="ghostline-card d-flex flex-column h-100">
-
-                            <span class="product-tag">
-                                Planned Product
-                            </span>
-
-                            <h3 class="mt-3">
-                                Ghostline Broker Operations
-                            </h3>
-
-                            <p class="text-muted-custom">
-
-                                A private brokerage platform for customers,
-                                carriers, loads, documents, communication,
-                                payments, revenue, and margins.
-
-                            </p>
-
-                            <a
-                                href="broker-operations.html"
-                                class="btn btn-ghostline mt-auto">
-
-                                Explore Broker Operations
-
-                            </a>
-
-                        </article>
-
-                    </div>
-
-                </div>
-
+            <h3 class="mb-3 text-2xl font-bold">Fleet & logistics workflows</h3>
+            <p class="mb-5 leading-relaxed" style="color: var(--text-muted)">
+              Software concepts informed by dispatch, equipment readiness,
+              maintenance, scheduling, and transportation operations.
+            </p>
+            <a
+              href="software.html"
+              class="theme-accent font-bold hover:underline"
+              >View business software &rarr;</a
+            >
+          </article>
+          <article class="glass-panel rounded-2xl p-8">
+            <div
+              class="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-[#2469c8] text-xl font-bold text-white"
+              aria-hidden="true"
+            >
+              ◇
             </div>
+            <h3 class="mb-3 text-2xl font-bold">
+              System planning & prototyping
+            </h3>
+            <p class="mb-5 leading-relaxed" style="color: var(--text-muted)">
+              Early architecture, workflow modeling, prototypes, and testing to
+              reduce uncertainty before expanding a system.
+            </p>
+            <a
+              href="contact.html"
+              class="theme-accent font-bold hover:underline"
+              >Talk about your idea &rarr;</a
+            >
+          </article>
+        </div>
+      </section>
 
-        </section>
+      <!-- PROCESS -->
+      <section
+        class="mx-auto max-w-7xl px-6 pb-24"
+        aria-labelledby="process-heading"
+      >
+        <div class="mb-10 max-w-3xl">
+          <p class="theme-accent mb-3 text-sm font-extrabold tracking-widest">
+            HOW WE THINK
+          </p>
+          <h2 id="process-heading" class="mb-5 text-4xl font-black md:text-5xl">
+            Understand. Design. <span class="theme-accent">Improve.</span>
+          </h2>
+          <p class="text-lg leading-relaxed" style="color: var(--text-muted)">
+            Our development approach follows a practical sequence, adapted from
+            the workflow-first philosophy behind the company's projects.
+          </p>
+        </div>
+        <div
+          class="overflow-hidden rounded-3xl border border-blue-400/30 bg-[#10243e] p-6 text-white shadow-2xl sm:p-9"
+        >
+          <ol class="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+            <li>
+              <span class="mb-5 block text-3xl font-black text-[#83baff]"
+                >01</span
+              >
+              <h3 class="mb-3 text-xl font-bold">Study the workflow</h3>
+              <p class="leading-relaxed text-slate-300">
+                Identify the people, tasks, information, constraints, and
+                decisions involved.
+              </p>
+            </li>
+            <li>
+              <span class="mb-5 block text-3xl font-black text-[#83baff]"
+                >02</span
+              >
+              <h3 class="mb-3 text-xl font-bold">Organize the system</h3>
+              <p class="leading-relaxed text-slate-300">
+                Define useful records, relationships, status changes, and
+                business rules.
+              </p>
+            </li>
+            <li>
+              <span class="mb-5 block text-3xl font-black text-[#83baff]"
+                >03</span
+              >
+              <h3 class="mb-3 text-xl font-bold">Build the core</h3>
+              <p class="leading-relaxed text-slate-300">
+                Develop and test a manageable version that proves the essential
+                workflow.
+              </p>
+            </li>
+            <li>
+              <span class="mb-5 block text-3xl font-black text-[#83baff]"
+                >04</span
+              >
+              <h3 class="mb-3 text-xl font-bold">Refine through use</h3>
+              <p class="leading-relaxed text-slate-300">
+                Improve based on testing, feedback, practical needs, and lessons
+                learned.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
 
+      <!-- PRINCIPLES -->
+      <section
+        class="mx-auto max-w-7xl px-6 pb-24"
+        aria-labelledby="principles-heading"
+      >
+        <p class="theme-accent mb-3 text-sm font-extrabold tracking-widest">
+          OUR PRINCIPLES
+        </p>
+        <h2
+          id="principles-heading"
+          class="mb-9 text-4xl font-black md:text-5xl"
+        >
+          The standards behind <span class="theme-accent">our work.</span>
+        </h2>
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <article class="glass-panel rounded-2xl p-7">
+            <h3 class="mb-3 text-xl font-bold">Practicality</h3>
+            <p style="color: var(--text-muted)">
+              Build technology with a clear purpose.
+            </p>
+          </article>
+          <article class="glass-panel rounded-2xl p-7">
+            <h3 class="mb-3 text-xl font-bold">Honesty</h3>
+            <p style="color: var(--text-muted)">
+              Represent capabilities and development stages accurately.
+            </p>
+          </article>
+          <article class="glass-panel rounded-2xl p-7">
+            <h3 class="mb-3 text-xl font-bold">Learning</h3>
+            <p style="color: var(--text-muted)">
+              Improve through testing, research, and iteration.
+            </p>
+          </article>
+          <article class="glass-panel rounded-2xl p-7">
+            <h3 class="mb-3 text-xl font-bold">Ownership</h3>
+            <p style="color: var(--text-muted)">
+              Take responsibility for decisions, communication, and quality.
+            </p>
+          </article>
+        </div>
+      </section>
 
-        <!-- =================================================
-             FOUNDER
-             ================================================= -->
-
-        <section
-            id="founder"
-            class="section-padding section-dark">
-
-            <div class="container">
-
-                <div class="text-center mb-5">
-                    <p class="section-label">Founder &amp; Leadership</p>
-                    <h2 class="section-title">Michael Robinson</h2>
-                    <p class="lead mx-auto" style="max-width: 900px;">
-                        Founder of Ghostline Technology LLC, combining military service,
-                        more than two decades of transportation and logistics experience,
-                        software development, and entrepreneurship.
-                    </p>
-                </div>
-
-                <div class="row">
-                    <div class="col-lg-8 mb-4 mb-lg-0">
-                        <article class="ghostline-card h-100">
-                            <h3>Founder | Ghostline Technology LLC</h3>
-
-                            <p class="text-muted-custom">
-                                Michael Robinson is the founder of <strong>Ghostline Technology LLC</strong>,
-                                an Arizona-based technology company focused on software development,
-                                interactive applications, and game development. His path into technology
-                                is built on a diverse professional background spanning military service,
-                                transportation and logistics, education, and entrepreneurship.
-                            </p>
-
-                            <p class="text-muted-custom">
-                                Born and raised in Phoenix, Arizona, Michael graduated from
-                                <strong>Paradise Valley High School in May 1997</strong>. Shortly after
-                                graduation, he enlisted in the <strong>United States Army in July 1997</strong>,
-                                beginning his military career in the U.S. Army Chemical Corps. He served
-                                until October 2000, gaining experience in disciplined operations,
-                                accountability, teamwork, and performing under demanding conditions.
-                                The principles developed during his military service—preparation,
-                                adaptability, persistence, and attention to detail—continue to influence
-                                his approach to both business and technology.
-                            </p>
-
-                            <p class="text-muted-custom">
-                                Following his military service, Michael entered the transportation industry
-                                and built a career spanning more than two decades as a professional truck
-                                driver. His 22 years in commercial transportation provided extensive
-                                firsthand experience with freight movement, logistics, operational
-                                efficiency, regulatory requirements, and the everyday challenges faced by
-                                drivers and transportation professionals. That experience later became
-                                particularly valuable as he began exploring technology designed around
-                                real-world operational problems.
-                            </p>
-
-                            <p class="text-muted-custom">
-                                Driven by a growing interest in computers and programming, Michael returned
-                                to higher education to pursue formal technology training. What began as an
-                                interest in computer programming developed into a broader commitment to
-                                <strong>software development, application design, and emerging technologies</strong>.
-                                He continues to expand his technical expertise through Software Development
-                                studies at <strong>Grand Canyon University</strong>, combining academic
-                                instruction with extensive hands-on development work.
-                            </p>
-
-                            <p class="text-muted-custom">
-                                Michael founded Ghostline Technology LLC as a platform for transforming ideas
-                                and practical experience into working technology. The company’s development
-                                efforts span business software, experimental applications, developer tools,
-                                simulation concepts, and interactive entertainment. Transportation-focused
-                                projects include <strong>TransitLogic</strong> and <strong>Fleet Track Pro</strong>,
-                                alongside additional work in decision systems, productivity tools, and
-                                software architecture.
-                            </p>
-
-                            <p class="text-muted-custom">
-                                Ghostline Technology also serves as the parent company for
-                                <strong>Ghostline Interactive</strong>, its interactive entertainment division.
-                                Through Ghostline Interactive, Michael applies software engineering, game
-                                design, historical research, environmental storytelling, and emerging
-                                creative technologies to original games and interactive experiences.
-                            </p>
-
-                            <p class="text-muted-custom">
-                                His development philosophy emphasizes experimentation and continuous
-                                improvement. Rather than limiting projects to theoretical concepts, Michael
-                                focuses on building functional prototypes, testing ideas, identifying
-                                weaknesses, and refining systems through practical use.
-                            </p>
-
-                            <p class="text-muted-custom mb-0">
-                                Today, from <strong>Maricopa, Arizona</strong>, Michael continues building
-                                Ghostline Technology with a long-term focus on practical software,
-                                innovative interactive experiences, and the belief that meaningful technology
-                                often begins with understanding a problem firsthand.
-                            </p>
-                        </article>
-                    </div>
-
-                    <div class="col-lg-4">
-                        <div class="ghostline-card h-100">
-                            <div class="process-step">
-                                <span class="process-number">01</span>
-                                <div>
-                                    <h3 class="h5">Education</h3>
-                                    <p class="text-muted-custom mb-0">
-                                        Paradise Valley High School, Class of May 1997; ongoing Software
-                                        Development studies at Grand Canyon University.
-                                    </p>
-                                </div>
-                            </div>
-
-                            <div class="process-step">
-                                <span class="process-number">02</span>
-                                <div>
-                                    <h3 class="h5">Military Service</h3>
-                                    <p class="text-muted-custom mb-0">
-                                        U.S. Army Chemical Corps, July 1997 to October 2000.
-                                    </p>
-                                </div>
-                            </div>
-
-                            <div class="process-step">
-                                <span class="process-number">03</span>
-                                <div>
-                                    <h3 class="h5">Transportation &amp; Logistics</h3>
-                                    <p class="text-muted-custom mb-0">
-                                        22 years of professional commercial driving and firsthand logistics
-                                        experience.
-                                    </p>
-                                </div>
-                            </div>
-
-                            <div class="process-step">
-                                <span class="process-number">04</span>
-                                <div>
-                                    <h3 class="h5">Technology &amp; Entrepreneurship</h3>
-                                    <p class="text-muted-custom mb-0">
-                                        Founder of Ghostline Technology LLC with work spanning business
-                                        software, development tools, prototypes, and interactive entertainment.
-                                    </p>
-                                </div>
-                            </div>
-
-                            <a href="contact.html" class="btn btn-ghostline mt-3">
-                                Contact Ghostline Technology
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
+      <!-- CONTACT CTA -->
+      <section class="mx-auto max-w-7xl px-6 pb-24">
+        <div
+          class="rounded-3xl bg-[#10243e] px-7 py-12 text-white shadow-2xl md:px-12 md:py-16"
+        >
+          <p class="mb-3 text-sm font-extrabold tracking-widest text-blue-200">
+            LET'S TALK ABOUT YOUR PROJECT
+          </p>
+          <div
+            class="flex flex-col items-start justify-between gap-7 lg:flex-row lg:items-center"
+          >
+            <div>
+              <h2 class="mb-4 max-w-2xl text-3xl font-black md:text-4xl">
+                Have a workflow to improve or a website to build?
+              </h2>
+              <p class="max-w-2xl text-lg leading-relaxed text-blue-100">
+                Tell us what you're trying to accomplish. We can start with the
+                problem, the people involved, and the practical requirements.
+              </p>
             </div>
-
-        </section>
-
-
-        <!-- =================================================
-             EXPERIENCE INTO SOFTWARE
-             ================================================= -->
-
-        <section class="section-padding">
-
-            <div class="container">
-
-                <div class="text-center mb-5">
-
-                    <p class="section-label">
-                        Experience Into Software
-                    </p>
-
-                    <h2 class="section-title">
-
-                        Industry knowledge can reveal the problems software
-
-                        <span class="accent-text">
-                            should solve.
-                        </span>
-
-                    </h2>
-
-                    <p
-                        class="lead mx-auto"
-                        style="max-width: 900px;">
-
-                        Ghostline’s operational products are influenced by
-                        firsthand experience with the disconnect between what
-                        a company needs to know and how that information is
-                        often recorded, communicated, or lost.
-
-                    </p>
-
-                </div>
-
-                <div class="row">
-
-                    <!-- Dispatch -->
-                    <div class="col-lg-4 mb-4">
-
-                        <article class="ghostline-card h-100">
-
-                            <span class="branch-code">
-                                DSP
-                            </span>
-
-                            <h3>
-                                Dispatch and Scheduling
-                            </h3>
-
-                            <p class="text-muted-custom mb-0">
-
-                                Coordinate people, vehicles, equipment,
-                                appointments, locations, workloads, and
-                                changing daily priorities.
-
-                            </p>
-
-                        </article>
-
-                    </div>
-
-                    <!-- Equipment -->
-                    <div class="col-lg-4 mb-4">
-
-                        <article class="ghostline-card h-100">
-
-                            <span class="branch-code">
-                                EQ
-                            </span>
-
-                            <h3>
-                                Fleet and Equipment
-                            </h3>
-
-                            <p class="text-muted-custom mb-0">
-
-                                Understand availability, assignment,
-                                inspection, repair status, maintenance history,
-                                and operational readiness.
-
-                            </p>
-
-                        </article>
-
-                    </div>
-
-                    <!-- Communication -->
-                    <div class="col-lg-4 mb-4">
-
-                        <article class="ghostline-card h-100">
-
-                            <span class="branch-code">
-                                INFO
-                            </span>
-
-                            <h3>
-                                Operational Information
-                            </h3>
-
-                            <p class="text-muted-custom mb-0">
-
-                                Replace disconnected messages, spreadsheets,
-                                paper records, and individual memory with
-                                organized information.
-
-                            </p>
-
-                        </article>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- =================================================
-             DEVELOPMENT PHILOSOPHY
-             ================================================= -->
-
-        <section class="section-padding section-dark">
-
-            <div class="container">
-
-                <div class="row align-items-center">
-
-                    <!-- Philosophy introduction -->
-                    <div class="col-lg-5 mb-5 mb-lg-0">
-
-                        <p class="section-label">
-                            Development Philosophy
-                        </p>
-
-                        <h2 class="section-title">
-
-                            Understand before attempting to
-
-                            <span class="accent-text">
-                                automate.
-                            </span>
-
-                        </h2>
-
-                        <p class="lead">
-
-                            A screen can function correctly and still fail the
-                            person expected to use it.
-
-                        </p>
-
-                        <p class="text-muted-custom">
-
-                            Ghostline projects begin by identifying the real
-                            responsibilities, decisions, relationships, and
-                            information involved in the process.
-
-                        </p>
-
-                    </div>
-
-                    <!-- Philosophy process -->
-                    <div class="col-lg-7">
-
-                        <div class="ghostline-card">
-
-                            <div class="process-step">
-
-                                <span class="process-number">
-                                    1
-                                </span>
-
-                                <div>
-
-                                    <h3 class="h5">
-                                        Study the Workflow
-                                    </h3>
-
-                                    <p class="text-muted-custom mb-0">
-
-                                        Identify who performs the work, what
-                                        information they need, and what
-                                        decisions must be made.
-
-                                    </p>
-
-                                </div>
-
-                            </div>
-
-                            <div class="process-step">
-
-                                <span class="process-number">
-                                    2
-                                </span>
-
-                                <div>
-
-                                    <h3 class="h5">
-                                        Organize the Information
-                                    </h3>
-
-                                    <p class="text-muted-custom mb-0">
-
-                                        Define the records, relationships,
-                                        rules, statuses, and responsibilities
-                                        the system must preserve.
-
-                                    </p>
-
-                                </div>
-
-                            </div>
-
-                            <div class="process-step">
-
-                                <span class="process-number">
-                                    3
-                                </span>
-
-                                <div>
-
-                                    <h3 class="h5">
-                                        Build the Core
-                                    </h3>
-
-                                    <p class="text-muted-custom mb-0">
-
-                                        Create the smallest useful version that
-                                        can demonstrate and test the primary
-                                        workflow.
-
-                                    </p>
-
-                                </div>
-
-                            </div>
-
-                            <div class="process-step">
-
-                                <span class="process-number">
-                                    4
-                                </span>
-
-                                <div>
-
-                                    <h3 class="h5">
-                                        Refine Through Use
-                                    </h3>
-
-                                    <p class="text-muted-custom mb-0">
-
-                                        Improve the product based on verified
-                                        needs, testing, feedback, and the
-                                        lessons learned during development.
-
-                                    </p>
-
-                                </div>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- =================================================
-             COMPANY VALUES
-             ================================================= -->
-
-        <section class="section-padding">
-
-            <div class="container">
-
-                <div class="text-center mb-5">
-
-                    <p class="section-label">
-                        Company Values
-                    </p>
-
-                    <h2 class="section-title">
-
-                        Principles guiding the Ghostline
-
-                        <span class="accent-text">
-                            organization.
-                        </span>
-
-                    </h2>
-
-                </div>
-
-                <div class="row">
-
-                    <!-- Practicality -->
-                    <div class="col-lg-3 col-md-6 mb-4">
-
-                        <article class="ghostline-card h-100">
-
-                            <span class="branch-code">
-                                P
-                            </span>
-
-                            <h3 class="h4">
-                                Practicality
-                            </h3>
-
-                            <p class="text-muted-custom mb-0">
-
-                                Build tools and experiences with a clear
-                                purpose.
-
-                            </p>
-
-                        </article>
-
-                    </div>
-
-                    <!-- Honesty -->
-                    <div class="col-lg-3 col-md-6 mb-4">
-
-                        <article class="ghostline-card h-100">
-
-                            <span class="branch-code">
-                                H
-                            </span>
-
-                            <h3 class="h4">
-                                Honesty
-                            </h3>
-
-                            <p class="text-muted-custom mb-0">
-
-                                Represent projects accurately according to
-                                their actual development stage.
-
-                            </p>
-
-                        </article>
-
-                    </div>
-
-                    <!-- Learning -->
-                    <div class="col-lg-3 col-md-6 mb-4">
-
-                        <article class="ghostline-card h-100">
-
-                            <span class="branch-code">
-                                L
-                            </span>
-
-                            <h3 class="h4">
-                                Learning
-                            </h3>
-
-                            <p class="text-muted-custom mb-0">
-
-                                Preserve technical growth and apply lessons to
-                                stronger future work.
-
-                            </p>
-
-                        </article>
-
-                    </div>
-
-                    <!-- Ownership -->
-                    <div class="col-lg-3 col-md-6 mb-4">
-
-                        <article class="ghostline-card h-100">
-
-                            <span class="branch-code">
-                                O
-                            </span>
-
-                            <h3 class="h4">
-                                Ownership
-                            </h3>
-
-                            <p class="text-muted-custom mb-0">
-
-                                Take responsibility for quality, decisions,
-                                communication, and results.
-
-                            </p>
-
-                        </article>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- =================================================
-             CURRENT DIRECTION
-             ================================================= -->
-
-        <section class="section-padding section-dark">
-
-            <div class="container">
-
-                <div class="row align-items-end mb-5">
-
-                    <div class="col-lg-7">
-
-                        <p class="section-label">
-                            Current Direction
-                        </p>
-
-                        <h2 class="section-title">
-
-                            Building foundations before attempting to
-
-                            <span class="accent-text">
-                                scale.
-                            </span>
-
-                        </h2>
-
-                    </div>
-
-                    <div class="col-lg-5">
-
-                        <p class="lead mb-0">
-
-                            Ghostline Technology is currently focused on
-                            education, product architecture, prototypes,
-                            portfolio development, branding, documentation,
-                            and core operational workflows.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="row">
-
-                    <!-- Now -->
-                    <div class="col-lg-4 mb-4">
-
-                        <article class="ghostline-card h-100">
-
-                            <span class="product-tag">
-                                Current
-                            </span>
-
-                            <h3 class="mt-3">
-                                Build the Foundation
-                            </h3>
-
-                            <ul class="product-list mb-0">
-
-                                <li>
-                                    Software-development education
-                                </li>
-
-                                <li>
-                                    Product and workflow design
-                                </li>
-
-                                <li>
-                                    Working prototypes
-                                </li>
-
-                                <li>
-                                    Website and brand development
-                                </li>
-
-                                <li>
-                                    Technical documentation
-                                </li>
-
-                            </ul>
-
-                        </article>
-
-                    </div>
-
-                    <!-- Next -->
-                    <div class="col-lg-4 mb-4">
-
-                        <article class="ghostline-card h-100">
-
-                            <span class="product-tag">
-                                Next
-                            </span>
-
-                            <h3 class="mt-3">
-                                Strengthen the Products
-                            </h3>
-
-                            <ul class="product-list mb-0">
-
-                                <li>
-                                    Refined user interfaces
-                                </li>
-
-                                <li>
-                                    Database-backed systems
-                                </li>
-
-                                <li>
-                                    Expanded testing
-                                </li>
-
-                                <li>
-                                    Product demonstrations
-                                </li>
-
-                                <li>
-                                    User and market research
-                                </li>
-
-                            </ul>
-
-                        </article>
-
-                    </div>
-
-                    <!-- Future -->
-                    <div class="col-lg-4 mb-4">
-
-                        <article class="ghostline-card h-100">
-
-                            <span class="product-tag">
-                                Future
-                            </span>
-
-                            <h3 class="mt-3">
-                                Move Toward Commercial Use
-                            </h3>
-
-                            <ul class="product-list mb-0">
-
-                                <li>
-                                    Pilot users
-                                </li>
-
-                                <li>
-                                    Commercial product releases
-                                </li>
-
-                                <li>
-                                    Hosted services
-                                </li>
-
-                                <li>
-                                    Expanded partnerships
-                                </li>
-
-                                <li>
-                                    Additional development capacity
-                                </li>
-
-                            </ul>
-
-                        </article>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- =================================================
-             COMPANY CALL TO ACTION
-             ================================================= -->
-
-        <section class="section-padding">
-
-            <div class="container">
-
-                <div class="contact-panel text-center">
-
-                    <p class="section-label">
-                        Ghostline Technology LLC
-                    </p>
-
-                    <h2 class="section-title">
-                        Practical experience. Technical growth. Defined purpose.
-                    </h2>
-
-                    <p
-                        class="lead mx-auto"
-                        style="max-width: 850px;">
-
-                        Ghostline Technology is building a focused organization
-                        for operational software, original interactive
-                        entertainment, technical research, and long-term
-                        product development.
-
-                    </p>
-
-                    <div class="mt-4">
-
-                        <a
-                            href="software.html"
-                            class="btn btn-ghostline mr-2 mb-2">
-
-                            Explore Ghostline Software
-
-                        </a>
-
-                        <a
-                            href="haunted-echoes.html"
-                            class="btn btn-ghostline-outline mr-2 mb-2">
-
-                            Visit Ghostline Interactive
-
-                        </a>
-
-                        <a
-                            href="labs.html"
-                            class="btn btn-ghostline-outline mr-2 mb-2">
-
-                            Explore Ghostline Labs
-
-                        </a>
-
-                        <a
-                            href="contact.html"
-                            class="btn btn-ghostline-outline mb-2">
-
-                            Contact Ghostline Tech
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
+            <a
+              href="contact.html"
+              class="shrink-0 rounded-lg bg-[#3178d8] px-7 py-4 font-bold text-white transition hover:bg-[#2462b5]"
+              >Request a Consultation</a
+            >
+          </div>
+        </div>
+      </section>
     </main>
 
-
-    <!-- =====================================================
-         FOOTER
-         ===================================================== -->
-
-    <footer class="site-footer">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-5 mb-4 mb-lg-0">
-                <img
-                    src="images/company_logo.png"
-                    alt="Ghostline Technology LLC"
-                    class="footer-logo">
-
-                <p>
-                    Practical software, original interactive entertainment,
-                    and a disciplined path from prototype to product.
-                </p>
-            </div>
-
-            <div class="col-6 col-lg-2 mb-4">
-                <h2 class="footer-heading">Divisions</h2>
-                <a href="software.html">Ghostline Software</a>
-                <a href="software-development.html">Software Development</a>
-                <a href="haunted-echoes.html">Ghostline Interactive</a>
-                <a href="labs.html">Ghostline Labs</a>
-            </div>
-
-            <div class="col-6 col-lg-2 mb-4">
-                <h2 class="footer-heading">Company</h2>
-                <a href="company.html">About</a>
-                <a href="company.html#founder">Founder</a>
-                <a href="contact.html">Contact</a>
-            </div>
-
-            <div class="col-lg-3">
-                <h2 class="footer-heading">Products &amp; Projects</h2>
-                <a href="construction-ops.html">Construction Ops</a>
-                <a href="load-board.html">Load Board</a>
-                <a href="broker-operations.html">Broker Operations</a>
-                <a href="ghostline-chess.html">Ghostline Chess</a>
-                <a href="arizona-paranormal.html">The 9th Vessel</a>
-                <a href="boston-ripper.html">The Boston Ripper</a>
-            </div>
+    <footer class="bg-[#101f34] px-6 py-10 text-slate-300">
+      <div
+        class="mx-auto flex max-w-7xl flex-col justify-between gap-6 sm:flex-row sm:items-center"
+      >
+        <div>
+          <p class="font-bold text-white">Ghostline Technology LLC</p>
+          <p class="mt-1 text-sm text-blue-200">
+            Software engineering & digital solutions
+          </p>
         </div>
-
-        <hr class="footer-rule">
-
-        <div class="d-md-flex justify-content-between">
-            <span>
-                &copy; <span id="currentYear" class="current-year"></span>
-                Ghostline Technology LLC.
-            </span>
-            <span>All rights reserved.</span>
+        <div class="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+          <a href="services.html" class="hover:text-white">Services</a
+          ><a href="software.html" class="hover:text-white">Software</a
+          ><a href="company.html" aria-current="page" class="text-blue-200"
+            >Company</a
+          ><a href="contact.html" class="hover:text-white">Contact</a>
         </div>
-
-        <p class="small text-center mt-3 mb-0">
-            Ghostline Tech&trade;, Ghostline Software&trade;,
-            Ghostline Construction Ops&trade;, Ghostline Load Board&trade;,
-            Ghostline Broker Operations&trade;, Ghostline Interactive&trade;,
-            and Ghostline Chess&trade; are trademarks of Ghostline Technology LLC.
-        </p>
-    </div>
-</footer>
-
-
-    <!-- =====================================================
-         JAVASCRIPT
-         ===================================================== -->
-
-    <!-- jQuery -->
-    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
-
-    <!-- Popper -->
-    <script
-        src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js">
-    </script>
-
-    <!-- Bootstrap -->
-    <script
-        src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js">
-    </script>
-
+      </div>
+      <p
+        class="mx-auto mt-8 max-w-7xl border-t border-blue-300/20 pt-5 text-xs"
+      >
+        &copy; <span id="currentYear">2026</span> Ghostline Technology LLC. All
+        rights reserved.
+      </p>
+    </footer>
+    <script src="js/business-theme.js" defer></script>
+    <script src="js/mobile-nav.js" defer></script>
     <script>
-
-        /* =================================================
-           CURRENT COPYRIGHT YEAR
-           ================================================= */
-
-        const currentYear =
-            document.getElementById("currentYear");
-
-        if (currentYear) {
-
-            currentYear.textContent =
-                new Date().getFullYear();
-
-        }
-
-
-        /* =================================================
-           WEBSITE THEME
-
-           Light Mode is the default.
-           The visitor's selection is remembered.
-           ================================================= */
-
-        const darkModeToggle =
-            document.getElementById("darkModeToggle");
-
-
-        function applyGhostlineTheme(theme) {
-
-            const useLightMode =
-                theme !== "dark";
-
-            document.body.classList.toggle(
-                "light-mode",
-                useLightMode
-            );
-
-            if (darkModeToggle) {
-
-                darkModeToggle.textContent =
-                    useLightMode
-                        ? "Dark Mode"
-                        : "Light Mode";
-
-                darkModeToggle.setAttribute(
-                    "aria-pressed",
-                    String(!useLightMode)
-                );
-
-            }
-
-        }
-
-
-        const savedTheme =
-            localStorage.getItem(
-                "ghostlineTheme"
-            ) || "light";
-
-        applyGhostlineTheme(savedTheme);
-
-
-        if (darkModeToggle) {
-
-            darkModeToggle.addEventListener(
-                "click",
-                function () {
-
-                    const currentTheme =
-                        document.body.classList.contains(
-                            "light-mode"
-                        )
-                            ? "light"
-                            : "dark";
-
-                    const newTheme =
-                        currentTheme === "light"
-                            ? "dark"
-                            : "light";
-
-                    localStorage.setItem(
-                        "ghostlineTheme",
-                        newTheme
-                    );
-
-                    applyGhostlineTheme(
-                        newTheme
-                    );
-
-                }
-            );
-
-        }
-
-
-        /* =================================================
-           CLOSE MOBILE MENU
-           ================================================= */
-
-        document.querySelectorAll(
-            ".navbar-nav .nav-link"
-        ).forEach(function (navigationLink) {
-
-            navigationLink.addEventListener(
-                "click",
-                function () {
-
-                    const navigationMenu =
-                        document.getElementById(
-                            "mainNavigation"
-                        );
-
-                    if (
-                        navigationMenu &&
-                        navigationMenu.classList.contains(
-                            "show"
-                        )
-                    ) {
-
-                        $(".navbar-collapse").collapse(
-                            "hide"
-                        );
-
-                    }
-
-                }
-            );
-
-        });
-
+      document.getElementById("currentYear").textContent =
+        new Date().getFullYear();
     </script>
-
-</body>
-
+  </body>
 </html>
