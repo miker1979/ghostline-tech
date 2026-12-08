@@ -189,3 +189,26 @@ body.business-page {
     box-shadow: none;
   }
 }
+
+/* Shared Tailwind navigation: explicit compatibility with the legacy Bootstrap pages. */
+.titanium-navigation {position:sticky;top:0;z-index:1050;background:#101f34;color:#edf3fa;border-bottom:1px solid #416082;}
+.titanium-navigation nav {max-width:90rem;margin:auto;padding-inline:clamp(.75rem,2vw,1.5rem);}
+.titanium-nav-row {display:flex;align-items:center;justify-content:space-between;gap:.75rem;min-height:5rem;}
+.titanium-navigation a {color:#edf3fa;text-decoration:none;}
+.titanium-navigation a:hover,.titanium-navigation a[aria-current="page"] {color:#83baff;}
+.titanium-navigation button {background:transparent;color:#c0d0e1;border:1px solid #52749b;border-radius:.5rem;cursor:pointer;}
+.titanium-navigation button:hover {background:#263c57;color:white;}
+.titanium-navigation button:focus-visible,.titanium-navigation a:focus-visible {outline:3px solid #83baff;outline-offset:3px;}
+.titanium-desktop-links {display:none;}
+.titanium-navigation .hidden {display:none!important;}
+.titanium-mobile-menu:not(.hidden) {display:block;}
+.titanium-brand-sub {display:block;}
+@media(min-width:80rem) {.titanium-desktop-links {display:flex;align-items:center;gap:1rem;} .titanium-menu-toggle,.titanium-mobile-menu {display:none!important;}}
+@media(max-width:30rem) {.titanium-brand-sub {display:none;} .titanium-nav-row {gap:.35rem;} .titanium-navigation #themeToggle {font-size:.75rem;padding:.35rem;} .titanium-navigation img {width:2.5rem;height:2.5rem;}}
+/* Preserve existing production content while migrating the homepage incrementally. */
+body.business-page.light-mode {background:linear-gradient(135deg,#b9c8d7,#e1e8ef);color:#172c46;}
+body.business-page:not(.light-mode) {background:linear-gradient(135deg,#142338,#263c57);color:#edf3fa;}
+body.business-page .hero-section {background:transparent;}
+body.business-page.light-mode .hero-title,body.business-page.light-mode .section-title {color:#172c46!important;}
+body.business-page.light-mode .accent-text,body.business-page.light-mode .section-label {color:#2469c8!important;}
+body.business-page:not(.light-mode) .accent-text,body.business-page:not(.light-mode) .section-label {color:#83baff!important;}

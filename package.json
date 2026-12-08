@@ -4,7 +4,8 @@
   "description": "The official website for **Ghostline Technology LLC**, presenting practical software projects, original interactive entertainment, and experimental concepts developed across the Ghostline organization.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build:css": "tailwindcss -i ./css/tailwind-input.css -o ./css/tailwind-output.css --minify",
+    "watch:css": "tailwindcss -i ./css/tailwind-input.css -o ./css/tailwind-output.css --watch"
   },
   "repository": {
     "type": "git",

@@ -11,12 +11,11 @@
 
     <script>
       try {
-        const saved = localStorage.getItem("ghostlineBusinessTheme");
+        const saved = localStorage.getItem("ghostlineTheme") || localStorage.getItem("ghostlineBusinessTheme");
 
         const dark =
           saved === "dark" ||
-          (saved === null &&
-            window.matchMedia("(prefers-color-scheme: dark)").matches);
+          false;
 
         document.documentElement.classList.toggle("business-dark", dark);
       } catch (error) {
@@ -27,154 +26,28 @@
 
   <body class="business-page min-h-screen">
     <!-- RESPONSIVE BUSINESS NAVIGATION -->
-    <header class="sticky top-0 z-50 border-b border-blue-300/20 bg-[#101f34]">
-      <nav class="mx-auto max-w-7xl px-6" aria-label="Main navigation">
-        <div class="flex min-h-24 items-center justify-between gap-4">
-          <!-- Company branding -->
-          <a href="theme-preview.html" class="flex items-center gap-3">
-            <img
-              src="images/company_logo.png"
-              alt=""
-              class="h-14 w-14 rounded-lg object-cover"
-            />
-
-            <div>
-              <span
-                class="block text-sm font-extrabold tracking-wide text-slate-100 sm:text-base sm:tracking-widest"
-              >
-                GHOSTLINE TECH
-              </span>
-
-              <span
-                class="hidden text-xs tracking-wider text-blue-200 sm:block"
-              >
-                GHOSTLINE TECHNOLOGY LLC
-              </span>
-            </div>
-          </a>
-
-          <!-- Desktop links -->
-          <div class="hidden items-center gap-6 lg:flex">
-            <a
-              href="theme-preview.html"
-              aria-current="page"
-              class="text-sm font-semibold text-blue-300"
-            >
-              Home
-            </a>
-
-            <a
-              href="services.html"
-              class="text-sm font-semibold text-slate-200 hover:text-blue-300"
-            >
-              Services
-            </a>
-
-            <a
-              href="software.html"
-              class="text-sm font-semibold text-slate-200 hover:text-blue-300"
-            >
-              Software
-            </a>
-
-            <a
-              href="haunted-echoes.html"
-              class="text-sm font-semibold text-slate-200 hover:text-blue-300"
-            >
-              Interactive
-            </a>
-
-            <a
-              href="contact.html"
-              class="text-sm font-semibold text-slate-200 hover:text-blue-300"
-            >
-              Contact
-            </a>
-          </div>
-
-          <!-- Theme and mobile controls -->
-          <div class="flex items-center gap-3">
-            <button
-              id="themeToggle"
-              type="button"
-              aria-pressed="false"
-              class="rounded-lg border border-blue-400/50 px-3 py-2 text-sm font-semibold text-blue-200 hover:bg-blue-400/10"
-            >
-              Dark Mode
-            </button>
-
-            <button
-              id="mobileMenuToggle"
-              type="button"
-              aria-label="Open navigation menu"
-              aria-controls="mobileMenu"
-              aria-expanded="false"
-              class="rounded-lg border border-blue-400/50 p-3 text-blue-200 hover:bg-blue-400/10 lg:hidden"
-            >
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                class="h-5 w-5"
-                aria-hidden="true"
-              >
-                <path d="M4 6h16M4 12h16M4 18h16" />
-              </svg>
-            </button>
-          </div>
-        </div>
-
-        <!-- Mobile dropdown -->
-        <div
-          id="mobileMenu"
-          class="hidden border-t border-blue-300/20 pb-5 pt-3 lg:hidden"
-        >
-          <div class="flex flex-col gap-1">
-            <!-- Home: Active page -->
-            <a
-              href="theme-preview.html"
-              aria-current="page"
-              class="rounded-lg bg-blue-400/10 px-4 py-3 font-semibold text-blue-300"
-            >
-              Home
-            </a>
-
-            <!-- Services: Inactive page -->
-            <a
-              href="services.html"
-              class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10"
-            >
-              Services
-            </a>
-
-            <a
-              href="software.html"
-              class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10"
-            >
-              Software
-            </a>
-
-            <a
-              href="haunted-echoes.html"
-              class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10"
-            >
-              Ghostline Interactive
-            </a>
-
-            <a
-              href="contact.html"
-              class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10"
-            >
-              Contact
-            </a>
-          </div>
-        </div>
-      </nav>
-    </header>
+    <header class="titanium-navigation sticky top-0 z-50 border-b border-blue-300/20 bg-[#101f34]">
+<nav class="mx-auto max-w-7xl px-6" aria-label="Main navigation">
+<div class="titanium-nav-row flex items-center justify-between gap-4">
+<a href="index.html" class="flex items-center gap-3"><img src="images/company_logo.png" alt="" class="h-14 w-14 rounded-lg object-cover"><span><span class="block text-sm font-extrabold text-slate-100">GHOSTLINE TECH</span><span class="titanium-brand-sub text-xs text-blue-200">GHOSTLINE TECHNOLOGY LLC</span></span></a>
+<div class="titanium-desktop-links"><a href="index.html" aria-current="page" class="text-sm font-semibold text-slate-200 hover:text-blue-300">Home</a>
+<a href="services.html"  class="text-sm font-semibold text-slate-200 hover:text-blue-300">Services</a>
+<a href="software.html"  class="text-sm font-semibold text-slate-200 hover:text-blue-300">Software</a>
+<a href="haunted-echoes.html"  class="text-sm font-semibold text-slate-200 hover:text-blue-300">Interactive</a>
+<a href="labs.html"  class="text-sm font-semibold text-slate-200 hover:text-blue-300">Labs</a>
+<a href="development-log.html"  class="text-sm font-semibold text-slate-200 hover:text-blue-300">Dev Log</a>
+<a href="company.html"  class="text-sm font-semibold text-slate-200 hover:text-blue-300">Company</a>
+<a href="contact.html"  class="text-sm font-semibold text-slate-200 hover:text-blue-300">Contact</a></div>
+<div class="flex items-center gap-3"><button id="themeToggle" type="button" aria-pressed="false" class="rounded-lg border border-blue-400/50 px-3 py-2 text-sm font-semibold text-blue-200">Dark Mode</button><button id="mobileMenuToggle" type="button" aria-label="Open navigation menu" aria-controls="mobileMenu" aria-expanded="false" class="titanium-menu-toggle rounded-lg border border-blue-400/50 p-3 text-blue-200"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-5 w-5" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></div>
+</div><div id="mobileMenu" class="hidden titanium-mobile-menu border-t border-blue-300/20 pb-5 pt-3"><div class="flex flex-col gap-1"><a href="index.html" aria-current="page" class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10">Home</a>
+<a href="services.html"  class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10">Services</a>
+<a href="software.html"  class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10">Software</a>
+<a href="haunted-echoes.html"  class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10">Interactive</a>
+<a href="labs.html"  class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10">Labs</a>
+<a href="development-log.html"  class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10">Dev Log</a>
+<a href="company.html"  class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10">Company</a>
+<a href="contact.html"  class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10">Contact</a></div></div>
+</nav></header>
 
     <!-- HERO -->
     <main class="tech-grid">
@@ -208,7 +81,7 @@
 
           <div class="flex flex-wrap gap-4">
             <a
-              href="#services"
+              href="services.html"
               class="rounded-lg bg-[#2469c8] px-7 py-4 font-bold text-white shadow-lg transition hover:bg-[#174d9c]"
             >
               Explore Our Services
