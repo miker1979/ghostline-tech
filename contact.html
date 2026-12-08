@@ -519,6 +519,11 @@
 
         }
 
+        #direct-email { scroll-margin-top: 120px; }
+        #direct-email:focus { outline: 2px solid var(--contact-cyan); outline-offset: 6px; }
+        .business-email-address { overflow-wrap: anywhere; font-weight: 700; }
+        .direct-email-actions { display: flex; flex-direction: column; gap: 12px; }
+        .direct-email-actions .btn { white-space: normal; }
     </style>
 </head>
 
@@ -645,7 +650,7 @@
                             </a>
 
                             <a
-                                href="mailto:mike.robinson1979@gmail.com"
+                                href="#direct-email"
                                 class="btn btn-contact-outline btn-lg mb-2">
 
                                 Email Directly
@@ -727,7 +732,7 @@
                             </a>
 
                             <a
-                                href="mailto:mike.robinson1979@gmail.com"
+                                href="mailto:michael.robinson@ghostlinetech.com"
                                 class="professional-link">
 
                                 <strong>
@@ -735,7 +740,7 @@
                                 </strong>
 
                                 <span>
-                                    mike.robinson1979@gmail.com
+                                    michael.robinson@ghostlinetech.com
                                 </span>
 
                             </a>
@@ -1399,25 +1404,24 @@
                                 MAIL
                             </span>
 
-                            <h3>
+                            <h3 id="direct-email" tabindex="-1">
                                 Direct Email
                             </h3>
 
                             <p>
 
-                                Send a professional message directly when the
-                                website contact form is not the preferred
-                                method.
+                                Choose how you'd like to email Michael Robinson.
 
                             </p>
 
-                            <a
-                                href="mailto:mike.robinson1979@gmail.com"
-                                class="btn btn-contact-outline mt-auto">
-
-                                Send an Email
-
-                            </a>
+                            <p class="business-email-address">michael.robinson@ghostlinetech.com</p>
+                            <div class="direct-email-actions mt-auto">
+                                <a href="mailto:michael.robinson@ghostlinetech.com" class="btn btn-contact-outline">Open email app</a>
+                                <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=michael.robinson%40ghostlinetech.com" target="_blank" rel="noopener noreferrer" class="btn btn-contact-outline">Compose in Gmail</a>
+                                <button id="copy-business-email" type="button" class="btn btn-contact-outline">Copy email address</button>
+                            </div>
+                            <p id="email-copy-status" class="small mt-3 mb-0" role="status" aria-live="polite"></p>
+                            <p class="small mt-3 mb-0">No email app configured? Use Gmail, copy the address into your email service, or <a href="#send-message">use the contact form</a>.</p>
 
                         </article>
 
@@ -1497,6 +1501,8 @@
     </div>
 </footer>
 
+
+    <script src="js/contact-email.js"></script>
 
     <!-- =====================================================
          JAVASCRIPT
