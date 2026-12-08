@@ -81,40 +81,33 @@
       ]
     }
     </script>
+<link rel="stylesheet" href="css/tailwind-output.css">
+<link rel="stylesheet" href="css/business-theme.css">
 </head>
 
-<body class="light-mode">
-<nav class="navbar navbar-expand-lg navbar-dark ghostline-navbar sticky-top">
-    <div class="container">
-        <a class="navbar-brand d-flex align-items-center" href="index.html">
-            <img src="images/company_logo.png" alt="" class="nav-logo mr-2">
-            <span>
-                <span class="brand-primary">GHOSTLINE TECH</span>
-                <span class="brand-secondary">GHOSTLINE TECHNOLOGY LLC</span>
-            </span>
-        </a>
-
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-
-        <div class="collapse navbar-collapse" id="mainNavigation">
-            <ul class="navbar-nav ml-auto align-items-lg-center">
-                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
-                    <li class="nav-item"><a class="nav-link active" href="software.html">Software</a></li>
-                <li class="nav-item"><a class="nav-link" href="haunted-echoes.html">Ghostline Interactive</a></li>
-                <li class="nav-item"><a class="nav-link" href="labs.html">Labs</a></li>
-                <li class="nav-item"><a class="nav-link" href="development-log.html">Dev Log</a></li>
-                <li class="nav-item"><a class="nav-link" href="company.html">Company</a></li>
-                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-                <li class="nav-item ml-lg-2">
-                    <button id="darkModeToggle" class="btn btn-sm btn-outline-info theme-button" type="button" aria-pressed="false">Dark Mode</button>
-                </li>
-            </ul>
-        </div>
-    </div>
-</nav>
+<body class="light-mode business-page titanium-business">
+<header class="titanium-navigation sticky top-0 z-50 border-b border-blue-300/20 bg-[#101f34]">
+<nav class="mx-auto max-w-7xl px-6" aria-label="Main navigation">
+<div class="titanium-nav-row flex items-center justify-between gap-4">
+<a href="index.html" class="flex items-center gap-3"><img src="images/company_logo.png" alt="" class="h-14 w-14 rounded-lg object-cover"><span><span class="block text-sm font-extrabold text-slate-100">GHOSTLINE TECH</span><span class="titanium-brand-sub text-xs text-blue-200">GHOSTLINE TECHNOLOGY LLC</span></span></a>
+<div class="titanium-desktop-links"><a href="index.html" class="text-sm font-semibold text-slate-200 hover:text-blue-300">Home</a>
+<a href="services.html"  class="text-sm font-semibold text-slate-200 hover:text-blue-300">Services</a>
+<a href="software.html"  class="text-sm font-semibold text-slate-200 hover:text-blue-300">Software</a>
+<a href="haunted-echoes.html"  class="text-sm font-semibold text-slate-200 hover:text-blue-300">Interactive</a>
+<a href="labs.html"  class="text-sm font-semibold text-slate-200 hover:text-blue-300">Labs</a>
+<a href="development-log.html"  class="text-sm font-semibold text-slate-200 hover:text-blue-300">Dev Log</a>
+<a href="company.html"  class="text-sm font-semibold text-slate-200 hover:text-blue-300">Company</a>
+<a href="contact.html"  class="text-sm font-semibold text-slate-200 hover:text-blue-300">Contact</a></div>
+<div class="flex items-center gap-3"><button id="themeToggle" type="button" aria-pressed="false" class="rounded-lg border border-blue-400/50 px-3 py-2 text-sm font-semibold text-blue-200">Dark Mode</button><button id="mobileMenuToggle" type="button" aria-label="Open navigation menu" aria-controls="mobileMenu" aria-expanded="false" class="titanium-menu-toggle rounded-lg border border-blue-400/50 p-3 text-blue-200"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-5 w-5" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></div>
+</div><div id="mobileMenu" class="hidden titanium-mobile-menu border-t border-blue-300/20 pb-5 pt-3"><div class="flex flex-col gap-1"><a href="index.html" class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10">Home</a>
+<a href="services.html"  class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10">Services</a>
+<a href="software.html"  class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10">Software</a>
+<a href="haunted-echoes.html"  class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10">Interactive</a>
+<a href="labs.html"  class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10">Labs</a>
+<a href="development-log.html"  class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10">Dev Log</a>
+<a href="company.html"  class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10">Company</a>
+<a href="contact.html"  class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10">Contact</a></div></div>
+</nav></header>
 
 <main>
     <section class="hero-section">
@@ -493,41 +486,8 @@
 <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
 <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
-<script>
-    const currentYear = document.getElementById("currentYear");
-    if (currentYear) currentYear.textContent = new Date().getFullYear();
-
-    const darkModeToggle = document.getElementById("darkModeToggle");
-    function applyGhostlineTheme(theme) {
-        const useLightMode = theme !== "dark";
-        document.body.classList.toggle("light-mode", useLightMode);
-        document.body.classList.toggle("dark-mode", !useLightMode);
-        if (darkModeToggle) {
-            darkModeToggle.textContent = useLightMode ? "Dark Mode" : "Light Mode";
-            darkModeToggle.setAttribute("aria-pressed", String(!useLightMode));
-        }
-    }
-
-    const savedTheme = localStorage.getItem("ghostlineTheme") || "light";
-    applyGhostlineTheme(savedTheme);
-
-    if (darkModeToggle) {
-        darkModeToggle.addEventListener("click", function () {
-            const isLight = document.body.classList.contains("light-mode");
-            const newTheme = isLight ? "dark" : "light";
-            localStorage.setItem("ghostlineTheme", newTheme);
-            applyGhostlineTheme(newTheme);
-        });
-    }
-
-    document.querySelectorAll(".navbar-nav .nav-link").forEach(function (navigationLink) {
-        navigationLink.addEventListener("click", function () {
-            const navigationMenu = document.getElementById("mainNavigation");
-            if (navigationMenu && navigationMenu.classList.contains("show")) {
-                $(".navbar-collapse").collapse("hide");
-            }
-        });
-    });
-</script>
+<script>const year=document.getElementById("currentYear");if(year)year.textContent=new Date().getFullYear();</script>
+<script src="js/business-theme.js" defer></script>
+<script src="js/mobile-nav.js" defer></script>
 </body>
 </html>

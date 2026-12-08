@@ -38,19 +38,19 @@
             --devlog-blue-light: #93c5fd;
             --devlog-blue-soft: rgba(37, 99, 235, 0.11);
 
-            --devlog-cyan: #0891b2;
-            --devlog-cyan-light: #67e8f9;
+            --devlog-cyan: #2469c8;
+            --devlog-cyan-light: #83baff;
 
             --devlog-green: #15803d;
             --devlog-green-light: #86efac;
             --devlog-green-soft: rgba(21, 128, 61, 0.11);
 
-            --devlog-text: #172033;
-            --devlog-muted: #4b5d70;
+            --devlog-text: #172c46;
+            --devlog-muted: #40556d;
             --devlog-border: #cbd5e1;
-            --devlog-background: #f4f7fa;
+            --devlog-background: #e1e8ef;
             --devlog-panel: #ffffff;
-            --devlog-panel-alt: #eaf1f7;
+            --devlog-panel-alt: #d3dce5;
         }
 
 
@@ -73,7 +73,7 @@
                     135deg,
                     #ffffff 0%,
                     #edf5ff 52%,
-                    #edfafa 100%
+                    #dce5ef 100%
                 );
         }
 
@@ -445,7 +445,7 @@
         .next-panel {
             height: 100%;
             padding: 1.5rem;
-            border: 1px solid rgba(8, 145, 178, 0.27);
+            border: 1px solid rgba(36, 105, 200, 0.27);
             border-top: 4px solid var(--devlog-cyan);
             border-radius: 12px;
             background-color: #f3fbfc;
@@ -489,30 +489,30 @@
            ================================================= */
 
         body.devlog-page.dark-mode {
-            background-color: #08111f !important;
+            background-color: #142338 !important;
             color: #e8eef6 !important;
         }
 
         body.devlog-page.dark-mode main {
-            background-color: #08111f !important;
+            background-color: #142338 !important;
         }
 
         body.devlog-page.dark-mode .devlog-hero {
             background:
                 linear-gradient(
                     135deg,
-                    #08111f 0%,
-                    #0f172a 52%,
-                    #102638 100%
+                    #142338 0%,
+                    #1d304a 52%,
+                    #263c57 100%
                 );
         }
 
         body.devlog-page.dark-mode .devlog-section {
-            background-color: #0f172a;
+            background-color: #1d304a;
         }
 
         body.devlog-page.dark-mode .devlog-section-alt {
-            background-color: #111e30;
+            background-color: #263c57;
         }
 
         body.devlog-page.dark-mode h1,
@@ -542,7 +542,7 @@
         body.devlog-page.dark-mode .timeline-card,
         body.devlog-page.dark-mode .archive-note {
             border-color: #405166;
-            background-color: #172235;
+            background-color: #263c57;
         }
 
         body.devlog-page.dark-mode .devlog-status-panel h2,
@@ -569,7 +569,7 @@
 
         body.devlog-page.dark-mode .status-item {
             border-color: #4b6075;
-            background-color: #101b2c;
+            background-color: #172c46;
         }
 
         body.devlog-page.dark-mode .status-item strong {
@@ -581,7 +581,7 @@
             background:
                 linear-gradient(
                     135deg,
-                    #172235,
+                    #263c57,
                     #152b43
                 );
         }
@@ -591,7 +591,7 @@
         }
 
         body.devlog-page.dark-mode .timeline-marker {
-            border-color: #111e30;
+            border-color: #263c57;
             box-shadow:
                 0 0 0 2px var(--devlog-blue-light),
                 0 5px 12px rgba(0, 0, 0, 0.4);
@@ -599,7 +599,7 @@
 
         body.devlog-page.dark-mode .screenshot-card {
             border-color: #405166;
-            background-color: #101b2c;
+            background-color: #172c46;
         }
 
         body.devlog-page.dark-mode .screenshot-caption {
@@ -668,72 +668,38 @@
         }
 
     </style>
+<link rel="stylesheet" href="css/tailwind-output.css">
+<link rel="stylesheet" href="css/business-theme.css">
 </head>
 
-<body class="light-mode devlog-page">
+<body class="light-mode devlog-page business-page titanium-business">
 
     <!-- =====================================================
          NAVIGATION
          ===================================================== -->
 
-    <nav class="navbar navbar-expand-lg navbar-dark ghostline-navbar sticky-top">
-    <div class="container">
-        <a class="navbar-brand d-flex align-items-center" href="index.html">
-            <img src="images/company_logo.png" alt="" class="nav-logo mr-2">
-            <span>
-                <span class="brand-primary">GHOSTLINE TECH</span>
-                <span class="brand-secondary">GHOSTLINE TECHNOLOGY LLC</span>
-            </span>
-        </a>
-
-        <button
-            class="navbar-toggler"
-            type="button"
-            data-toggle="collapse"
-            data-target="#mainNavigation"
-            aria-controls="mainNavigation"
-            aria-expanded="false"
-            aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-
-        <div class="collapse navbar-collapse" id="mainNavigation">
-            <ul class="navbar-nav ml-auto align-items-lg-center">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="software.html">Software</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="haunted-echoes.html">Ghostline Interactive</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link active" href="labs.html" aria-current="page">Labs</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="development-log.html">Dev Log</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="company.html">Company</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="contact.html">Contact</a>
-                    </li>
-                <li class="nav-item ml-lg-2">
-                    <button
-                        id="darkModeToggle"
-                        class="btn btn-sm btn-outline-info theme-button"
-                        type="button"
-                        aria-pressed="false">
-                        Dark Mode
-                    </button>
-                </li>
-            </ul>
-        </div>
-    </div>
-</nav>
+    <header class="titanium-navigation sticky top-0 z-50 border-b border-blue-300/20 bg-[#101f34]">
+<nav class="mx-auto max-w-7xl px-6" aria-label="Main navigation">
+<div class="titanium-nav-row flex items-center justify-between gap-4">
+<a href="index.html" class="flex items-center gap-3"><img src="images/company_logo.png" alt="" class="h-14 w-14 rounded-lg object-cover"><span><span class="block text-sm font-extrabold text-slate-100">GHOSTLINE TECH</span><span class="titanium-brand-sub text-xs text-blue-200">GHOSTLINE TECHNOLOGY LLC</span></span></a>
+<div class="titanium-desktop-links"><a href="index.html" class="text-sm font-semibold text-slate-200 hover:text-blue-300">Home</a>
+<a href="services.html"  class="text-sm font-semibold text-slate-200 hover:text-blue-300">Services</a>
+<a href="software.html"  class="text-sm font-semibold text-slate-200 hover:text-blue-300">Software</a>
+<a href="haunted-echoes.html"  class="text-sm font-semibold text-slate-200 hover:text-blue-300">Interactive</a>
+<a href="labs.html"  class="text-sm font-semibold text-slate-200 hover:text-blue-300">Labs</a>
+<a href="development-log.html"  class="text-sm font-semibold text-slate-200 hover:text-blue-300">Dev Log</a>
+<a href="company.html"  class="text-sm font-semibold text-slate-200 hover:text-blue-300">Company</a>
+<a href="contact.html"  class="text-sm font-semibold text-slate-200 hover:text-blue-300">Contact</a></div>
+<div class="flex items-center gap-3"><button id="themeToggle" type="button" aria-pressed="false" class="rounded-lg border border-blue-400/50 px-3 py-2 text-sm font-semibold text-blue-200">Dark Mode</button><button id="mobileMenuToggle" type="button" aria-label="Open navigation menu" aria-controls="mobileMenu" aria-expanded="false" class="titanium-menu-toggle rounded-lg border border-blue-400/50 p-3 text-blue-200"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-5 w-5" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></div>
+</div><div id="mobileMenu" class="hidden titanium-mobile-menu border-t border-blue-300/20 pb-5 pt-3"><div class="flex flex-col gap-1"><a href="index.html" class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10">Home</a>
+<a href="services.html"  class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10">Services</a>
+<a href="software.html"  class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10">Software</a>
+<a href="haunted-echoes.html"  class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10">Interactive</a>
+<a href="labs.html"  class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10">Labs</a>
+<a href="development-log.html"  class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10">Dev Log</a>
+<a href="company.html"  class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10">Company</a>
+<a href="contact.html"  class="rounded-lg px-4 py-3 text-slate-200 hover:bg-white/10">Contact</a></div></div>
+</nav></header>
 
 
     <main>
@@ -1736,160 +1702,10 @@
         src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js">
     </script>
 
-    <script>
+    <script>const year=document.getElementById("currentYear");if(year)year.textContent=new Date().getFullYear();</script>
 
-        /* =================================================
-           CURRENT YEAR
-           ================================================= */
-
-        const currentYear =
-            document.getElementById("currentYear");
-
-        if (currentYear) {
-
-            currentYear.textContent =
-                new Date().getFullYear();
-
-        }
-
-
-        /* =================================================
-           THEME CONTROL
-
-           Light Mode is the default.
-           Both body theme classes are controlled explicitly.
-           ================================================= */
-
-        const darkModeToggle =
-            document.getElementById("darkModeToggle");
-
-        const themeStorageKey =
-            "ghostlineTheme";
-
-
-        function applyGhostlineTheme(theme) {
-
-            const useDarkMode =
-                theme === "dark";
-
-            document.body.classList.toggle(
-                "dark-mode",
-                useDarkMode
-            );
-
-            document.body.classList.toggle(
-                "light-mode",
-                !useDarkMode
-            );
-
-            if (darkModeToggle) {
-
-                darkModeToggle.textContent =
-                    useDarkMode
-                        ? "Light Mode"
-                        : "Dark Mode";
-
-                darkModeToggle.setAttribute(
-                    "aria-pressed",
-                    String(useDarkMode)
-                );
-
-            }
-
-        }
-
-
-        /*
-           Remove the legacy theme setting used by
-           the original development-log page.
-        */
-
-        localStorage.removeItem("theme");
-
-
-        const savedTheme =
-            localStorage.getItem(
-                themeStorageKey
-            );
-
-        const startingTheme =
-            savedTheme === "dark"
-                ? "dark"
-                : "light";
-
-        applyGhostlineTheme(
-            startingTheme
-        );
-
-
-        if (darkModeToggle) {
-
-            darkModeToggle.addEventListener(
-                "click",
-                function () {
-
-                    const darkModeIsActive =
-                        document.body.classList.contains(
-                            "dark-mode"
-                        );
-
-                    const newTheme =
-                        darkModeIsActive
-                            ? "light"
-                            : "dark";
-
-                    localStorage.setItem(
-                        themeStorageKey,
-                        newTheme
-                    );
-
-                    applyGhostlineTheme(
-                        newTheme
-                    );
-
-                }
-            );
-
-        }
-
-
-        /* =================================================
-           CLOSE MOBILE NAVIGATION
-           ================================================= */
-
-        document.querySelectorAll(
-            ".navbar-nav .nav-link"
-        ).forEach(function (navigationLink) {
-
-            navigationLink.addEventListener(
-                "click",
-                function () {
-
-                    const navigationMenu =
-                        document.getElementById(
-                            "mainNavigation"
-                        );
-
-                    if (
-                        navigationMenu &&
-                        navigationMenu.classList.contains(
-                            "show"
-                        )
-                    ) {
-
-                        $(".navbar-collapse").collapse(
-                            "hide"
-                        );
-
-                    }
-
-                }
-            );
-
-        });
-
-    </script>
-
+<script src="js/business-theme.js" defer></script>
+<script src="js/mobile-nav.js" defer></script>
 </body>
 
 </html>

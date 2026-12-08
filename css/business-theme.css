@@ -286,3 +286,16 @@ body.titanium-log.dark-mode .status {color:#c0dfff;border-color:#52749b;}
 body.titanium-log .bodycopy {overflow-wrap:anywhere;}
 /* Tailwind's collapse utility is visibility-based; keep Bootstrap archive accordion semantics. */
 body.titanium-business .collapse {visibility:visible;}
+
+/* Product identity accents remain distinct against the shared Titanium Blue shell. */
+body.titanium-business.light-mode .construction-accent-text {color:#c2410c;}
+body.titanium-business.dark-mode .construction-accent-text {color:#fdba74;}
+body.titanium-business.light-mode .broker-accent-text {color:#166534;}
+body.titanium-business.dark-mode .broker-accent-text {color:#86efac;}
+body.titanium-business.light-mode .loadboard-accent-text {color:#174d9c;}
+body.titanium-business.dark-mode .loadboard-accent-text {color:#83baff;}
+body.titanium-business.loadboard-page {--loadboard-cyan:#83baff;--loadboard-cyan-dark:#2469c8;--loadboard-cyan-soft:rgba(36,105,200,.12);}
+body.titanium-business .cm-terminal {background:#142338;border-color:#52749b;}
+body.titanium-business .cm-terminal-head {background:#263c57;}
+body.titanium-business .cm-terminal .cm-cyan {color:#83baff;}
+body.titanium-business .cm-terminal-body {overflow-wrap:anywhere;}
