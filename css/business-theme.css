@@ -264,3 +264,25 @@ body.titanium-business.contact-page.dark-mode .btn-contact-outline:hover,body.ti
 body.titanium-business.contact-page.dark-mode .contact-form-panel p {color:#c0d0e1!important;}
 body.titanium-business.contact-page.dark-mode .business-email-address {color:#83baff;}
 body.titanium-business section[id] {scroll-margin-top:105px;}
+
+/* Development Log: align the existing timeline and archive with Titanium Blue. */
+body.titanium-log .hero {background:linear-gradient(135deg,#b9c8d7,#e1e8ef);}
+body.titanium-log.dark-mode .hero {background:linear-gradient(135deg,#142338,#263c57);}
+body.titanium-log .cyan,body.titanium-log .date {color:#2469c8;}
+body.titanium-log.dark-mode .cyan,body.titanium-log.dark-mode .date {color:#83baff;}
+body.titanium-log .alt {background:#d3dce5;}
+body.titanium-log.dark-mode .alt {background:#1d304a;}
+body.titanium-log .timeline::before {background:linear-gradient(#2469c8,#52749b);}
+body.titanium-log .entry::before {background:#2469c8;border-color:#edf3fa;box-shadow:0 0 0 2px #2469c8;}
+body.titanium-log.dark-mode .entry::before {background:#83baff;border-color:#142338;box-shadow:0 0 0 2px #83baff;}
+body.titanium-log .cardlog,body.titanium-log .snapshot {background:#edf3fa;border-color:#aab8c8;}
+body.titanium-log.dark-mode .cardlog,body.titanium-log.dark-mode .snapshot {background:#263c57;border-color:#52749b;}
+body.titanium-log .snapshot {border-top:5px solid #2469c8;}
+body.titanium-log.dark-mode .snapshot {border-top-color:#83baff;}
+body.titanium-log .head {border-color:#aab8c8;}
+body.titanium-log.dark-mode .head {border-color:#52749b;}
+body.titanium-log .status {background:rgba(36,105,200,.12);border-color:rgba(36,105,200,.35);color:#174d9c;}
+body.titanium-log.dark-mode .status {color:#c0dfff;border-color:#52749b;}
+body.titanium-log .bodycopy {overflow-wrap:anywhere;}
+/* Tailwind's collapse utility is visibility-based; keep Bootstrap archive accordion semantics. */
+body.titanium-business .collapse {visibility:visible;}
