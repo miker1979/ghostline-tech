@@ -212,3 +212,26 @@ body.business-page .hero-section {background:transparent;}
 body.business-page.light-mode .hero-title,body.business-page.light-mode .section-title {color:#172c46!important;}
 body.business-page.light-mode .accent-text,body.business-page.light-mode .section-label {color:#2469c8!important;}
 body.business-page:not(.light-mode) .accent-text,body.business-page:not(.light-mode) .section-label {color:#83baff!important;}
+
+/* Titanium Blue services: retain pricing, FAQ and responsive rate table. */
+body.services-titanium {--ghostline-cyan:#83baff;--ghostline-cyan-light:#c0dfff;--ghostline-blue:#3178d8;--ghostline-border:rgba(100,145,200,.35);--ghostline-navy-light:#172c46;--ghostline-panel:#263c57;--ghostline-muted:#c0d0e1;}
+body.services-titanium.light-mode {--ghostline-cyan:#2469c8;--ghostline-cyan-light:#174d9c;--ghostline-muted:#40556d;}
+body.services-titanium.light-mode .section-dark {background:#d3dce5;}
+body.services-titanium:not(.light-mode) .section-dark {background:#1d304a;}
+body.services-titanium.light-mode .ghostline-card {background:linear-gradient(145deg,#f4f7fb,#dce5ef)!important;color:#172c46;}
+body.services-titanium .services-brief {background:radial-gradient(ellipse at top right,#2c496a,transparent 65%),#10243e;border-color:#52749b;}
+body.services-titanium .brief-top,body.services-titanium .brief-list li span {color:#83baff;}
+body.services-titanium .service-index,body.services-titanium .service-link,body.services-titanium .services-rates td:last-child {color:#83baff;}
+body.services-titanium.light-mode .service-index,body.services-titanium.light-mode .service-link,body.services-titanium.light-mode .services-rates td:last-child {color:#174d9c;}
+body.services-titanium .services-rates tbody tr {background:#1c304a;}
+body.services-titanium .services-rates tbody tr:nth-child(even) {background:#263c57;}
+body.services-titanium.light-mode .services-rates tbody tr {background:#edf3fa;}
+body.services-titanium.light-mode .services-rates tbody tr:nth-child(even) {background:#dbe5ef;}
+body.services-titanium .services-rates thead {background:rgba(49,120,216,.12);}
+body.services-titanium .btn-ghostline {background:#2469c8;color:white!important;}
+body.services-titanium .btn-ghostline:hover {background:#174d9c;color:white!important;}
+body.services-titanium .btn-ghostline-outline {border-color:#52749b;}
+body.services-titanium .contact-panel {background:linear-gradient(135deg,#263c57,#142338);}
+body.services-titanium.light-mode .contact-panel {background:linear-gradient(135deg,#edf3fa,#cbd9e8);}
+body.services-titanium.light-mode .product-tag {color:#174d9c;background:rgba(36,105,200,.08);border-color:rgba(36,105,200,.3);}
+body.services-titanium .site-footer {border-top-color:#52749b;}
