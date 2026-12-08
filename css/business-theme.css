@@ -235,3 +235,32 @@ body.services-titanium .contact-panel {background:linear-gradient(135deg,#263c57
 body.services-titanium.light-mode .contact-panel {background:linear-gradient(135deg,#edf3fa,#cbd9e8);}
 body.services-titanium.light-mode .product-tag {color:#174d9c;background:rgba(36,105,200,.08);border-color:rgba(36,105,200,.3);}
 body.services-titanium .site-footer {border-top-color:#52749b;}
+
+/* Shared business palette for Software, Company and Contact. */
+body.titanium-business {--ghostline-cyan:#83baff;--ghostline-cyan-light:#c0dfff;--ghostline-blue:#3178d8;--ghostline-border:rgba(100,145,200,.35);--ghostline-navy-light:#172c46;--ghostline-panel:#263c57;--ghostline-muted:#c0d0e1;}
+body.titanium-business.light-mode {--ghostline-cyan:#2469c8;--ghostline-cyan-light:#174d9c;--ghostline-muted:#40556d;}
+body.titanium-business.light-mode .section-dark {background:#d3dce5;}
+body.titanium-business:not(.light-mode) .section-dark {background:#1d304a;}
+body.titanium-business.light-mode .ghostline-card {background:linear-gradient(145deg,#f4f7fb,#dce5ef)!important;color:#172c46;}
+body.titanium-business .btn-ghostline {background:#2469c8;color:white!important;}
+body.titanium-business .btn-ghostline:hover {background:#174d9c;color:white!important;}
+body.titanium-business .btn-ghostline-outline {border-color:#52749b;}
+body.titanium-business .contact-panel {background:linear-gradient(135deg,#263c57,#142338);}
+body.titanium-business.light-mode .contact-panel {background:linear-gradient(135deg,#edf3fa,#cbd9e8);}
+body.titanium-business.light-mode .product-tag {color:#174d9c;background:rgba(36,105,200,.08);border-color:rgba(36,105,200,.3);}
+body.titanium-business .site-footer {border-top-color:#52749b;}
+body.titanium-business .ghostline-card:hover {border-color:var(--ghostline-cyan);}
+body.titanium-business .hero-section::before {background:radial-gradient(circle at 25% 30%,rgba(36,105,200,.10),transparent 28rem);}
+body.titanium-business .hero-section::after {background-image:linear-gradient(rgba(65,105,150,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(65,105,150,.07) 1px,transparent 1px);}
+body.titanium-business .branch-code,body.titanium-business .process-number {background:rgba(36,105,200,.12);border-color:var(--ghostline-border);}
+body.titanium-business .fleettrack-shot {border-color:var(--ghostline-border);}
+body.titanium-business.dark-mode .fleettrack-shot {background:#263c57;}
+body.titanium-business.contact-page.light-mode .hero-section {background:linear-gradient(135deg,#b9c8d7,#e1e8ef)!important;}
+body.titanium-business.contact-page.light-mode .contact-section {background:#edf3fa!important;}
+body.titanium-business.contact-page.light-mode .contact-section-alt {background:#d3dce5!important;}
+body.titanium-business.contact-page .contact-card,body.titanium-business.contact-page .professional-panel,body.titanium-business.contact-page .contact-form-panel {border-top-color:#2469c8;}
+body.titanium-business.contact-page.dark-mode .contact-card,body.titanium-business.contact-page.dark-mode .professional-panel,body.titanium-business.contact-page.dark-mode .contact-form-panel {border-top-color:#83baff;}
+body.titanium-business.contact-page.dark-mode .btn-contact-outline:hover,body.titanium-business.contact-page.dark-mode .btn-contact-outline:focus {color:white!important;}
+body.titanium-business.contact-page.dark-mode .contact-form-panel p {color:#c0d0e1!important;}
+body.titanium-business.contact-page.dark-mode .business-email-address {color:#83baff;}
+body.titanium-business section[id] {scroll-margin-top:105px;}

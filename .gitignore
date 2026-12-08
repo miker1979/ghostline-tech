@@ -1,1 +1,4 @@
 images.zip
+
+# Local npm dependencies
+node_modules/
