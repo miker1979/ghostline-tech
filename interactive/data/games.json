@@ -1,0 +1,76 @@
+[
+  {
+    "id": "ghostline-chess",
+    "title": "Ghostline Chess",
+    "status": "released",
+    "label": "Available now",
+    "genre": "Gothic strategy",
+    "platform": "Windows",
+    "cover": "../images/chess_cover_art.png",
+    "alt": "Ghostline Chess cover artwork",
+    "description": "The Hallowed Saints face The Damned in a gothic chess experience.",
+    "url": "../ghostline-chess.html",
+    "download": "https://github.com/miker1979/Ghostline-Chess/releases/download/v1.2.0/GhostlineChess-v1.2.0-win-x64.zip",
+    "version": "1.2.0"
+  },
+  {
+    "id": "war-of-the-damned",
+    "title": "War of the Damned",
+    "status": "prototype",
+    "label": "Playable prototype",
+    "genre": "Gothic card strategy",
+    "platform": "Prototype",
+    "cover": "../images/war-of-the-damned-cover.jpg",
+    "alt": "War of the Damned cover artwork",
+    "description": "A gothic strategy project in active prototype development.",
+    "url": "../war-of-the-damned.html"
+  },
+  {
+    "id": "the-9th-vessel",
+    "title": "The 9th Vessel",
+    "status": "development",
+    "label": "Design / preproduction",
+    "genre": "Co-op paranormal horror",
+    "platform": "Planned",
+    "cover": null,
+    "alt": "",
+    "description": "Four investigators confront a buried mystery in the fictional town of Calder, Arizona.",
+    "url": "../arizona-paranormal.html"
+  },
+  {
+    "id": "boston-ripper",
+    "title": "The Boston Ripper: Blood Before Liberty",
+    "status": "concept",
+    "label": "Concept",
+    "genre": "Historical mystery horror",
+    "platform": "Planned",
+    "cover": "../images/boston-ripper-cover.png",
+    "alt": "The Boston Ripper concept cover",
+    "description": "Investigate a deadly mystery amid colonial unrest.",
+    "url": "../boston-ripper.html"
+  },
+  {
+    "id": "witchfinder",
+    "title": "The Witchfinder: Salem",
+    "status": "concept",
+    "label": "Concept",
+    "genre": "Supernatural investigation",
+    "platform": "Planned",
+    "cover": "../images/witchfinder-salem-cover.png",
+    "alt": "The Witchfinder: Salem concept cover",
+    "description": "Follow evidence through a town consumed by fear and suspicion.",
+    "url": "../witchfinder-salem.html"
+  },
+  {
+    "id": "whiteout",
+    "title": "Whiteout Protocol",
+    "status": "concept",
+    "label": "Crypt concept",
+    "genre": "Survival horror",
+    "platform": "Planned",
+    "cover": "../images/whiteout-protocol-cover.jpg",
+    "alt": "Whiteout Protocol concept cover",
+    "description": "Explore a dormant experimental horror concept from The Crypt.",
+    "url": "../crypt.html"
+  }
+]
