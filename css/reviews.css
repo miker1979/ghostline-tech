@@ -1,0 +1,19 @@
+/* Titanium Blue reviews */
+.reviews-page .reviews-main{color:var(--text-main);background:linear-gradient(135deg,var(--page-bg),var(--page-end))}
+.reviews-page .reviews-shell{width:min(1180px,calc(100% - 3rem));margin:auto}
+.reviews-page .reviews-hero{display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;align-items:center;padding:clamp(3rem,7vw,6rem) 0}
+.reviews-page .reviews-kicker{color:var(--accent);font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.12em;margin-bottom:.75rem}
+.reviews-page h1{font-size:clamp(2.5rem,5.5vw,4.8rem);line-height:1.05;letter-spacing:-.04em;font-weight:850;color:var(--text-main)}
+.reviews-page h1 span{color:var(--accent)}.reviews-page h2{font-size:clamp(1.5rem,3vw,2.25rem);font-weight:750;color:var(--text-main)}
+.reviews-page main p{color:var(--text-muted)}.reviews-page main p.reviews-kicker{color:var(--accent)}.reviews-page .reviews-lead{font-size:1.15rem;max-width:62ch}
+.reviews-page .review-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.reviews-page .review-button{display:inline-flex;justify-content:center;align-items:center;min-height:44px;background:#2469c8;color:white!important;border:1px solid #2469c8;border-radius:8px;padding:.7rem 1.15rem;font-weight:700;text-decoration:none;cursor:pointer}
+.reviews-page .review-button:hover{background:#174d9c}.reviews-page .review-button.outline{background:transparent;color:var(--text-main)!important;border-color:var(--accent)}
+.reviews-page .review-panel{background:var(--surface);border:1px solid var(--panel-border);border-radius:14px;padding:clamp(1.2rem,3vw,2rem);box-shadow:0 10px 24px #00000010}
+.reviews-page .reviews-section{padding:2.5rem 0;border-top:1px solid var(--panel-border);scroll-margin-top:6rem}.reviews-page .reviews-section:last-child{padding-bottom:4rem}
+.reviews-page .reviews-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.reviews-page .review-form-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:2rem;align-items:start}
+.reviews-page .review-form{display:grid;gap:.6rem}.reviews-page .review-form label,.reviews-page .review-form legend{color:var(--text-main);font-size:.95rem;font-weight:650}
+.reviews-page .review-form input:not([type=radio]):not([type=checkbox]),.reviews-page .review-form textarea,.reviews-page .review-form select{width:100%;border:1px solid var(--panel-border);border-radius:6px;min-height:44px;padding:.65rem;color:var(--text-main);background:var(--page-end);margin-bottom:.5rem}
+.reviews-page .review-form :is(input,textarea,select):focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.reviews-page .rating-options{display:flex;flex-wrap:wrap;gap:.45rem 1rem;padding:.4rem 0}.reviews-page .rating-options label,.reviews-page .review-consent{display:flex;gap:.5rem;align-items:flex-start}.reviews-page input[type=radio],.reviews-page input[type=checkbox]{accent-color:#2469c8;flex:none;margin-top:.25rem}.reviews-page .review-note{font-size:.8rem;margin:0}.reviews-page .review-stars{font-size:1.2rem;color:var(--accent);font-weight:700;letter-spacing:.08em}.reviews-page .review-quote{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:780px){.reviews-page .reviews-shell{width:calc(100% - 2rem)}.reviews-page .reviews-hero,.reviews-page .review-form-grid,.reviews-page .reviews-grid{grid-template-columns:1fr}}
