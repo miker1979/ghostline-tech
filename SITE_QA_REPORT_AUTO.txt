@@ -1,5 +1,5 @@
 Ghostline Website Automated QA Report
-Generated: 2026-12-08 00:17:52 UTC
+Generated: 2026-12-10 19:21:27 UTC
 
 === EXISTING HTML LOCAL-LINK / ENCODING AUDIT ===
 Ghostline website QA
