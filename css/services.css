@@ -89,3 +89,24 @@ section[id] { scroll-margin-top: 105px; }
   .services-rates td:last-child { white-space: normal; padding-top: 4px; font-size: 1.1rem; }
   .services-rates td:last-child::before { content: "USD · "; font-size: .8rem; font-weight: 500; }
 }
+
+/* Fixed-price package shortcuts: consistent sizing, separate primary action. */
+.services-hero-action { margin: 0 0 26px; }
+.services-package-nav { margin-top: 0; }
+.services-hero .services-package-label { margin: 0 0 12px; font-size: .75rem; font-weight: 800; letter-spacing: .08em; }
+.services-package-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.services-package-tile { display: flex; flex-direction: column; justify-content: space-between; gap: 10px; min-width: 0; padding: 14px 13px; border: 1px solid var(--ghostline-border-strong); border-radius: 10px; background: rgba(6,24,44,.44); color: #edf8ff; text-decoration: none; transition: background-color .2s, border-color .2s; }
+.services-package-tile .package-name { font-size: .86rem; font-weight: 650; line-height: 1.4; }
+.services-package-tile .package-price { display: flex; align-items: center; justify-content: space-between; gap: 5px; color: #81ebe8; font-size: 1.4rem; font-weight: 800; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.services-package-tile .package-price span { font-size: 1rem; }
+.services-package-tile:hover, .services-package-tile:focus-visible { background: #15465b; border-color: #81ebe8; color: #fff; text-decoration: none; }
+.services-package-tile:focus-visible { outline: 3px solid #139da8; outline-offset: 3px; }
+body.light-mode .services-package-tile { color: #172c46; background: rgba(255,255,255,.78); border-color: #8bc9d3; }
+body.light-mode .services-package-tile .package-price { color: #076a7a; }
+body.light-mode .services-package-tile:hover, body.light-mode .services-package-tile:focus-visible { background: #e0edf2; border-color: #139da8; }
+@media (max-width: 575.98px) {
+  .services-package-grid { grid-template-columns: minmax(0, 1fr); }
+  .services-package-tile { flex-direction: row; align-items: center; gap: 16px; padding: 13px 16px; }
+  .services-package-tile .package-price { gap: 12px; flex-shrink: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .services-package-tile { transition: none; } }

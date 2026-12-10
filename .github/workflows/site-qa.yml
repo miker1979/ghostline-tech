@@ -269,10 +269,32 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Publish only a report for the current main revision.
+          # A newer push has its own audit; do not overwrite its report.
+          git fetch origin refs/heads/main:refs/remotes/origin/main
+          audited_sha="$(git rev-parse HEAD)"
+          if [ "$audited_sha" != "$(git rev-parse origin/main)" ]; then
+            echo "A newer main revision exists; skipping stale audit report."
+            exit 0
+          fi
+
           git add SITE_QA_REPORT_AUTO.txt
           if git diff --cached --quiet; then
             echo "Audit report unchanged."
-          else
-            git commit -m "Update automated website QA report"
-            git push
+            exit 0
           fi
+
+          git commit -m "Update automated website QA report"
+          if git push origin HEAD:main; then
+            exit 0
+          fi
+
+          # A push may arrive between the freshness check and publication.
+          # Skip only if main actually advanced; otherwise surface the failure.
+          git fetch origin refs/heads/main:refs/remotes/origin/main
+          if [ "$audited_sha" != "$(git rev-parse origin/main)" ]; then
+            echo "Main advanced during publication; newer audit takes precedence."
+            exit 0
+          fi
+          echo "Audit report push failed without a newer main revision."
+          exit 1

@@ -1,15 +1,13 @@
 Ghostline Website Automated QA Report
-Generated: 2026-12-08 00:17:52 UTC
+Generated: 2026-12-10 19:37:13 UTC
 
 === EXISTING HTML LOCAL-LINK / ENCODING AUDIT ===
 Ghostline website QA
 Root: /home/runner/work/ghostline-tech/ghostline-tech
 
-Found 1 issue(s):
+PASS: No encoding artifacts or missing local href/src targets found.
 
-MISSING   /home/runner/work/ghostline-tech/ghostline-tech/crypt.html  -> video/ghostline-interactive-intro.mp4
-
-site-qa.ps1 exit code: 1
+site-qa.ps1 exit code: 0
 
 === COMPREHENSIVE REPOSITORY / ASSET AUDIT ===
 Repository files checked: 108
@@ -49,7 +47,7 @@ Root HTML not in sitemap (review as legacy/private utility):
   REVIEW  thankyou.html
 
 --- MISSING LOCAL RUNTIME REFERENCES ---
-  BROKEN  crypt.html -> video/ghostline-interactive-intro.mp4
+  PASS: no missing local href/src targets in root HTML pages.
 
 --- DIRECTORY / CASE CONSISTENCY ---
   PASS: canonical images/ directory casing is lowercase.
@@ -103,7 +101,7 @@ Unreferenced media files: 18
   WORKFLOW  .github/workflows/site-qa.yml
 
 --- SUMMARY ---
-Missing local references: 1
+Missing local references: 0
 Legacy/non-sitemap root HTML pages: 4
 Exact duplicate groups: 0
 Unreferenced media candidates: 18
