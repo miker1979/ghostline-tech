@@ -19,10 +19,17 @@ function link(text, href, primary = false) {
 function card(game) {
   const article = element("article", "game-card");
   article.dataset.status = game.status;
-  const cover = element("div", game.cover ? "cover" : "cover cover-placeholder");
-  if (game.cover) {
+  const cover = element("div", (game.cover || game.previewCover) ? "cover" : "cover cover-placeholder");
+  if (game.cover || game.previewCover) {
     const img = element("img");
-    img.src = game.cover; img.alt = game.alt; img.loading = "lazy"; img.decoding = "async";
+    img.alt = game.alt; img.loading = "lazy"; img.decoding = "async";
+    img.addEventListener("error", () => {
+      cover.className = "cover cover-placeholder";
+      const label = element("div", "", game.title);
+      label.append(element("small", "", "Artwork in development"));
+      cover.replaceChildren(label);
+    }, { once: true });
+    img.src = game.cover || game.previewCover;
     cover.append(img);
   } else {
     const label = element("div", "", game.title);

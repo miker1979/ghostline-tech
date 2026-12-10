@@ -16,3 +16,9 @@ Open http://localhost:8000/interactive/ . HTTP is required for the JSON catalog;
 4. Establish creator submission permissions, moderation and privacy rules before accepting public uploads.
 5. Preserve old URLs and update navigation/sitemap only after review and production approval.
 No new game server, creator upload system, storefront or account system is implemented in GI-001.
+
+## GI-002 — Expanded portal preview
+- Separate Play Online, Creator Showcase and Studio News pages are now linked by the gaming navigation.
+- The 9th Vessel uses an optional provisional previewCover at ../images/the-9th-vessel-red-cover.jpg. Add the approved JPG before deployment; the game catalog displays a text fallback if the asset is unavailable. Do not overwrite the retired artwork.
+- All other game links and the existing corporate site remain intact.
+- Browser multiplayer and creator upload/approval infrastructure remain planned. Creator interest uses the existing contact page.

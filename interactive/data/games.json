@@ -33,9 +33,10 @@
     "genre": "Co-op paranormal horror",
     "platform": "Planned",
     "cover": null,
-    "alt": "",
+    "alt": "The 9th Vessel provisional concept artwork: a haunted mining town beneath a crimson moon",
     "description": "Four investigators confront a buried mystery in the fictional town of Calder, Arizona.",
-    "url": "../arizona-paranormal.html"
+    "url": "../arizona-paranormal.html",
+    "previewCover": "../images/the-9th-vessel-red-cover.jpg"
   },
   {
     "id": "boston-ripper",
