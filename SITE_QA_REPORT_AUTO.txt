@@ -1,5 +1,5 @@
 Ghostline Website Automated QA Report
-Generated: 2026-12-11 22:32:03 UTC
+Generated: 2026-12-11 22:37:26 UTC
 
 === EXISTING HTML LOCAL-LINK / ENCODING AUDIT ===
 Ghostline website QA
@@ -88,7 +88,7 @@ Exact duplicate groups: 0
 Approx duplicate storage: 0.0 MiB
 
 --- UNREFERENCED MEDIA CANDIDATES ---
-Unreferenced media files: 19
+Unreferenced media files: 18
   REVIEW  haunted-echoes-studio-intro.mp4 (5.14 MiB)
   REVIEW  Video/haunted-echoes-studio-intro.mp4 (3.47 MiB)
   REVIEW  images/the-9th-vessel-cover.png (3.02 MiB)
@@ -100,7 +100,6 @@ Unreferenced media files: 19
   REVIEW  images/Gothic Card Set/ChatGPT Image Aug 14, 2026, 5503_00_21 PM (8).png (2.79 MiB)
   REVIEW  images/Gothic Card Set/Ch56atGPT Image Aug 14, 2026, 03_00_20 PM (5).png (2.78 MiB)
   REVIEW  images/Gothic Card Set/C987hatGPT Image Aug 14, 2026, 03_00_19 PM (4).png (2.77 MiB)
-  REVIEW  images/the-9th-vessel-red-cover.jpg (2.05 MiB)
   REVIEW  images/photo1.jpg (1.78 MiB)
   REVIEW  images/photo3.jpg (1.39 MiB)
   REVIEW  images/ghostline-social-preview-v2.png (0.64 MiB)
@@ -122,5 +121,5 @@ Unreferenced media files: 19
 Missing local references: 0
 Legacy/non-sitemap root HTML pages: 5
 Exact duplicate groups: 0
-Unreferenced media candidates: 19
+Unreferenced media candidates: 18
 Duplicate storage estimate: 0.0 MiB
