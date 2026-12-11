@@ -1,0 +1,15 @@
+/* Client portfolio uses shared Titanium Blue review layout and footer. */
+.portfolio-page .portfolio-aside ol{list-style:none;padding:0;margin:1.2rem 0 0;counter-reset:process}
+.portfolio-page .portfolio-aside li{counter-increment:process;display:grid;grid-template-columns:2.4rem 1fr;gap:.15rem .8rem;padding:1rem 0;border-top:1px solid var(--panel-border);color:var(--text-main)}
+.portfolio-page .portfolio-aside li::before{content:"0" counter(process);grid-row:span 2;color:var(--accent);font-weight:800;font-size:1.1rem}
+.portfolio-page .portfolio-aside li span{grid-column:2;color:var(--text-muted);font-size:.93rem}
+.portfolio-page .portfolio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.25rem}
+.portfolio-page .portfolio-grid .review-panel{display:flex;flex-direction:column;min-width:0;overflow-wrap:anywhere}
+.portfolio-page .portfolio-grid h3{font-size:1.35rem;font-weight:750;color:var(--text-main)}
+.portfolio-page .portfolio-grid a{color:var(--accent);font-weight:700;margin-top:auto}
+.portfolio-page .portfolio-grid img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:var(--page-end);border:1px solid var(--panel-border);border-radius:8px;margin-bottom:1rem}
+.portfolio-page .portfolio-meta{font-size:.85rem;color:var(--text-muted)}
+.portfolio-page .portfolio-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.25rem}
+.portfolio-page .portfolio-cta .review-actions{margin:0}
+@media(max-width:900px){.portfolio-page .portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.portfolio-page .portfolio-grid{grid-template-columns:1fr}}
