@@ -1,0 +1,20 @@
+name = "ghostline-admin"
+main = "src/index.js"
+compatibility_date = "2026-12-10"
+workers_dev = true
+preview_urls = false
+
+[vars]
+ACCESS_TEAM_URL = "https://YOUR-TEAM.cloudflareaccess.com"
+ACCESS_AUD = "REPLACE_WITH_ACCESS_APPLICATION_AUD"
+ADMIN_EMAIL = "REPLACE_WITH_YOUR_ADMIN_EMAIL"
+TURNSTILE_SITE_KEY = "REPLACE_WITH_PUBLIC_SITE_KEY"
+PUBLIC_ORIGIN = "https://ghostlinetech.com"
+# Set to the exact Worker/custom-domain hostname used for the review form.
+REVIEW_HOST = "REPLACE_WITH_WORKER_HOSTNAME"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ghostline-admin"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "migrations"
