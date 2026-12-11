@@ -304,3 +304,15 @@ body.titanium-business .cm-terminal-body {overflow-wrap:anywhere;}
 .titanium-navigation a.titanium-admin-link{border:1px solid #52749b;border-radius:.4rem;padding:.35rem .6rem;white-space:nowrap;color:#c0dfff;}
 .titanium-navigation a.titanium-admin-link:hover{background:#263c57;color:#fff;}
 .titanium-mobile-menu a.titanium-admin-link{margin-top:.25rem;padding:.75rem 1rem;}
+
+/* Homepage contrast: readable category labels and calls to action in both themes. */
+body.home-page.light-mode .product-tag{color:#17427a;background:#e3edf8;border-color:#7b9bc0;}
+body.home-page:not(.light-mode) .product-tag{color:#c0dfff;background:#263c57;border-color:#7197c2;}
+body.home-page .btn-ghostline{background:#2469c8;color:#fff!important;}
+body.home-page .btn-ghostline:hover,body.home-page .btn-ghostline:focus{background:#174d9c;color:#fff!important;}
+body.home-page.light-mode .btn-ghostline-outline{background:#edf3fa;border-color:#52749b;color:#172c46!important;}
+body.home-page.light-mode .btn-ghostline-outline:hover,body.home-page.light-mode .btn-ghostline-outline:focus{background:#d3e3f5;border-color:#2469c8;color:#17427a!important;}
+body.home-page:not(.light-mode) .btn-ghostline-outline{background:#172c46;border-color:#83baff;color:#edf3fa!important;}
+body.home-page:not(.light-mode) .btn-ghostline-outline:hover,body.home-page:not(.light-mode) .btn-ghostline-outline:focus{background:#263c57;color:#c0dfff!important;}
+body.home-page .btn:focus-visible{outline:3px solid #174d9c;outline-offset:3px;}
+body.home-page:not(.light-mode) .btn:focus-visible{outline-color:#83baff;}
