@@ -299,3 +299,8 @@ body.titanium-business .cm-terminal {background:#142338;border-color:#52749b;}
 body.titanium-business .cm-terminal-head {background:#263c57;}
 body.titanium-business .cm-terminal .cm-cyan {color:#83baff;}
 body.titanium-business .cm-terminal-body {overflow-wrap:anywhere;}
+
+/* Staff access: public link only; authorization enforced by Cloudflare and Worker. */
+.titanium-navigation a.titanium-admin-link{border:1px solid #52749b;border-radius:.4rem;padding:.35rem .6rem;white-space:nowrap;color:#c0dfff;}
+.titanium-navigation a.titanium-admin-link:hover{background:#263c57;color:#fff;}
+.titanium-mobile-menu a.titanium-admin-link{margin-top:.25rem;padding:.75rem 1rem;}
