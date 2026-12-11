@@ -1284,3 +1284,21 @@ body.light-mode .site-footer small {
     object-position: center;
     background: #050608;
 }
+
+/* Audit: Titanium Blue footer stays readable in both page themes. */ 
+body .site-footer {
+  --ghostline-muted: #c6d7e8;
+  --ghostline-cyan: #a4ceff;
+  background: linear-gradient(180deg, #1d304a 0%, #142338 100%) !important;
+  border-top-color: #52749b;
+  color: #c6d7e8;
+}
+body .site-footer .footer-heading,
+body.light-mode .site-footer .footer-heading { color: #edf3fa !important; }
+body .site-footer a,
+body.light-mode .site-footer a { color: #c6d7e8 !important; }
+body .site-footer a:hover,
+body .site-footer a:focus-visible,
+body.light-mode .site-footer a:hover,
+body.light-mode .site-footer a:focus-visible { color: #a4ceff !important; text-decoration: underline; }
+body .site-footer .footer-rule { border-color: #52749b; }
