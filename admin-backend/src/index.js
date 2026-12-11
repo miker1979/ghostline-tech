@@ -2,7 +2,7 @@ import { jwtVerify, createRemoteJWKSet } from "jose";
 import { adminPage, reviewPage, style } from "./pages.js";
 import { adminScript } from "./admin-ui.js";
 const jwks = new Map();
-const headers = {"Cache-Control":"no-store","X-Content-Type-Options":"nosniff","Referrer-Policy":"no-referrer","X-Frame-Options":"DENY"};
+const headers = {"Cache-Control":"no-store","X-Content-Type-Options":"nosniff","Referrer-Policy":"same-origin","X-Frame-Options":"DENY"};
 const send=(body,status=200,type="text/plain; charset=utf-8",extra={})=>new Response(body,{status,headers:{...headers,"Content-Type":type,...extra}});
 const json=(body,status=200,extra={})=>send(JSON.stringify(body),status,"application/json; charset=utf-8",extra);
 const html=(body,status=200,publicForm=false)=>send(body,status,"text/html; charset=utf-8",{"Content-Security-Policy":"default-src 'none'; style-src 'self'; script-src 'self'"+(publicForm?" https://challenges.cloudflare.com":"")+"; frame-src "+(publicForm?"https://challenges.cloudflare.com":"'none'")+"; connect-src 'self'"+(publicForm?" https://challenges.cloudflare.com":"")+"; form-action 'self'; base-uri 'none'; frame-ancestors 'none'"});
@@ -26,7 +26,8 @@ async function verifiedChallenge(req,env,token){
  const result=await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify",{method:"POST",body});
  const data=await result.json();return data.success===true&&data.hostname===env.REVIEW_HOST&&data.action==="customer_review";
 }
-function cors(req,env){const o=req.headers.get("Origin");return o&&o===env.PUBLIC_ORIGIN?{"Access-Control-Allow-Origin":o,"Vary":"Origin"}:{};}
+// These origins may read only the consent-filtered public GET endpoints. No credentialed CORS or admin CORS.
+function cors(req,env){const o=req.headers.get("Origin");const allowed=[env.PUBLIC_ORIGIN,"https://www.ghostlinetech.com","http://127.0.0.1:5500","http://localhost:5500"];return o&&allowed.includes(o)?{"Access-Control-Allow-Origin":o,"Vary":"Origin"}:{"Vary":"Origin"};}
 export default {async fetch(req,env){
  const u=new URL(req.url),p=u.pathname,m=req.method;
  try{
