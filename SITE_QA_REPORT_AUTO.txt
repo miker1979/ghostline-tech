@@ -1,5 +1,5 @@
 Ghostline Website Automated QA Report
-Generated: 2026-12-10 19:37:13 UTC
+Generated: 2026-12-11 22:24:24 UTC
 
 === EXISTING HTML LOCAL-LINK / ENCODING AUDIT ===
 Ghostline website QA
@@ -10,10 +10,10 @@ PASS: No encoding artifacts or missing local href/src targets found.
 site-qa.ps1 exit code: 0
 
 === COMPREHENSIVE REPOSITORY / ASSET AUDIT ===
-Repository files checked: 108
-Root HTML pages: 27
-Sitemap/public pages: 23
-Media files: 40
+Repository files checked: 145
+Root HTML pages: 30
+Sitemap/public pages: 29
+Media files: 41
 
 --- PUBLIC / LEGACY PAGE INVENTORY ---
 Public pages from sitemap:
@@ -22,6 +22,7 @@ Public pages from sitemap:
   KEEP  boston-ripper.html
   KEEP  broker-operations.html
   KEEP  choicemaker.html
+  KEEP  client-portfolio.html
   KEEP  company.html
   KEEP  construction-ops.html
   KEEP  contact.html
@@ -32,8 +33,13 @@ Public pages from sitemap:
   KEEP  ghostline-chess.html
   KEEP  haunted-echoes.html
   KEEP  index.html
+  KEEP  interactive/creators.html
+  KEEP  interactive/index.html
+  KEEP  interactive/news.html
+  KEEP  interactive/play.html
   KEEP  labs.html
   KEEP  load-board.html
+  KEEP  reviews.html
   KEEP  services.html
   KEEP  software-development.html
   KEEP  software.html
@@ -45,6 +51,7 @@ Root HTML not in sitemap (review as legacy/private utility):
   REVIEW  load-board-demo.html
   REVIEW  navbar.html
   REVIEW  thankyou.html
+  REVIEW  theme-preview.html
 
 --- MISSING LOCAL RUNTIME REFERENCES ---
   PASS: no missing local href/src targets in root HTML pages.
@@ -56,14 +63,24 @@ Root HTML not in sitemap (review as legacy/private utility):
   KEEP: images/witchfinder-salem-cover.png public_refs=['haunted-echoes.html', 'witchfinder-salem.html']
 
 --- CSS / JS USAGE ---
+  KEEP: css/business-theme.css refs=['broker-operations.html', 'choicemaker.html', 'client-portfolio.html', 'company.html', 'construction-ops.html', 'contact.html', 'development-log.html', 'fleettrack-development-log.html', 'index.html', 'labs.html', 'load-board.html', 'reviews.html', 'services.html', 'software-development.html', 'software.html', 'thankyou.html', 'theme-preview.html']
   REVIEW-UNREFERENCED: css/calculator.css refs=[]
+  KEEP: css/client-portfolio.css refs=['client-portfolio.html']
+  KEEP: css/reviews.css refs=['client-portfolio.html', 'reviews.html']
   KEEP: css/services.css refs=['services.html']
-  KEEP: css/styles.css refs=['academic-archive.html', 'arizona-paranormal.html', 'boston-ripper.html', 'broker-operations.html', 'choicemaker.html', 'company.html', 'construction-ops.html', 'contact.html', 'crypt.html', 'development-log.html', 'fleettrack-development-log.html', 'ghostline-chess-development-log.html', 'ghostline-chess.html', 'haunted-echoes.html', 'index.html', 'labs.html', 'load-board-demo.html', 'load-board.html', 'services.html', 'software-development.html', 'software.html', 'thankyou.html', 'war-of-the-damned-development-log.html', 'war-of-the-damned.html', 'witchfinder-salem.html']
+  KEEP: css/styles.css refs=['academic-archive.html', 'arizona-paranormal.html', 'boston-ripper.html', 'broker-operations.html', 'choicemaker.html', 'client-portfolio.html', 'company.html', 'construction-ops.html', 'contact.html', 'crypt.html', 'development-log.html', 'fleettrack-development-log.html', 'ghostline-chess-development-log.html', 'ghostline-chess.html', 'haunted-echoes.html', 'index.html', 'labs.html', 'load-board-demo.html', 'load-board.html', 'reviews.html', 'services.html', 'software-development.html', 'software.html', 'thankyou.html', 'war-of-the-damned-development-log.html', 'war-of-the-damned.html', 'witchfinder-salem.html']
+  REVIEW-UNREFERENCED: css/tailwind-input.css refs=[]
+  KEEP: css/tailwind-output.css refs=['broker-operations.html', 'choicemaker.html', 'client-portfolio.html', 'company.html', 'construction-ops.html', 'contact.html', 'development-log.html', 'fleettrack-development-log.html', 'index.html', 'labs.html', 'load-board.html', 'reviews.html', 'services.html', 'software-development.html', 'software.html', 'thankyou.html', 'theme-preview.html']
+  KEEP: js/business-theme.js refs=['broker-operations.html', 'choicemaker.html', 'client-portfolio.html', 'company.html', 'construction-ops.html', 'contact.html', 'development-log.html', 'fleettrack-development-log.html', 'index.html', 'labs.html', 'load-board.html', 'reviews.html', 'services.html', 'software-development.html', 'software.html', 'thankyou.html', 'theme-preview.html']
   REVIEW-UNREFERENCED: js/calculator.js refs=[]
+  KEEP: js/client-portfolio.js refs=['client-portfolio.html']
   KEEP: js/contact-email.js refs=['contact.html']
   REVIEW-UNREFERENCED: js/copyright.js refs=[]
+  KEEP: js/mobile-nav.js refs=['broker-operations.html', 'choicemaker.html', 'client-portfolio.html', 'company.html', 'construction-ops.html', 'contact.html', 'development-log.html', 'fleettrack-development-log.html', 'index.html', 'labs.html', 'load-board.html', 'reviews.html', 'services.html', 'software-development.html', 'software.html', 'thankyou.html', 'theme-preview.html']
   REVIEW-UNREFERENCED: js/mycode.js refs=[]
   REVIEW-UNREFERENCED: js/myscript.js refs=[]
+  KEEP: js/project-showcase.js refs=['theme-preview.html']
+  KEEP: js/reviews.js refs=['reviews.html']
   REVIEW-UNREFERENCED: js/theme.js refs=[]
 
 --- EXACT DUPLICATES ---
@@ -71,7 +88,7 @@ Exact duplicate groups: 0
 Approx duplicate storage: 0.0 MiB
 
 --- UNREFERENCED MEDIA CANDIDATES ---
-Unreferenced media files: 18
+Unreferenced media files: 19
   REVIEW  haunted-echoes-studio-intro.mp4 (5.14 MiB)
   REVIEW  Video/haunted-echoes-studio-intro.mp4 (3.47 MiB)
   REVIEW  images/the-9th-vessel-cover.png (3.02 MiB)
@@ -83,6 +100,7 @@ Unreferenced media files: 18
   REVIEW  images/Gothic Card Set/ChatGPT Image Aug 14, 2026, 5503_00_21 PM (8).png (2.79 MiB)
   REVIEW  images/Gothic Card Set/Ch56atGPT Image Aug 14, 2026, 03_00_20 PM (5).png (2.78 MiB)
   REVIEW  images/Gothic Card Set/C987hatGPT Image Aug 14, 2026, 03_00_19 PM (4).png (2.77 MiB)
+  REVIEW  images/the-9th-vessel-red-cover.jpg (2.05 MiB)
   REVIEW  images/photo1.jpg (1.78 MiB)
   REVIEW  images/photo3.jpg (1.39 MiB)
   REVIEW  images/ghostline-social-preview-v2.png (0.64 MiB)
@@ -102,7 +120,7 @@ Unreferenced media files: 18
 
 --- SUMMARY ---
 Missing local references: 0
-Legacy/non-sitemap root HTML pages: 4
+Legacy/non-sitemap root HTML pages: 5
 Exact duplicate groups: 0
-Unreferenced media candidates: 18
+Unreferenced media candidates: 19
 Duplicate storage estimate: 0.0 MiB
