@@ -67,6 +67,12 @@ export default {async fetch(req,env){
     const result=await env.DB.prepare("UPDATE reviews SET status=? WHERE id=? AND (? <> 'published' OR consent=1)").bind(b.status,b.id,b.status).run();
     return result.meta.changes===1?json({ok:true}):json({error:"Review not found or publication consent missing"},409);
    }
+   if(p==="/admin/api/reviews/delete"&&m==="POST"){
+    const b=await readJson(req);
+    if(!b||typeof b.id!=="string"||!b.id||b.id.length>128||b.confirm!==true)return json({error:"Invalid deletion request"},400);
+    const result=await env.DB.prepare("DELETE FROM reviews WHERE id=? AND status='rejected'").bind(b.id).run();
+    return result.meta.changes===1?json({ok:true}):json({error:"Only rejected reviews can be deleted; review may have changed or already been removed."},409);
+   }
    if(p==="/admin/api/projects"&&m==="POST"){
     const b=await readJson(req);if(!b||typeof b!=="object")return json({error:"Invalid project"},400);
     const title=clean(b.title,120),service=clean(b.service,120),summary=clean(b.summary,3000),url=safeUrl(clean(b.url,2048)),permission=b.permission===true?1:0,published=b.published===true?1:0;
