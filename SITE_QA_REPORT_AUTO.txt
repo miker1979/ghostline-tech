@@ -1,5 +1,5 @@
 Ghostline Website Automated QA Report
-Generated: 2026-12-11 22:40:41 UTC
+Generated: 2026-12-16 07:27:45 UTC
 
 === EXISTING HTML LOCAL-LINK / ENCODING AUDIT ===
 Ghostline website QA
@@ -10,10 +10,10 @@ PASS: No encoding artifacts or missing local href/src targets found.
 site-qa.ps1 exit code: 0
 
 === COMPREHENSIVE REPOSITORY / ASSET AUDIT ===
-Repository files checked: 145
+Repository files checked: 147
 Root HTML pages: 30
 Sitemap/public pages: 29
-Media files: 41
+Media files: 43
 
 --- PUBLIC / LEGACY PAGE INVENTORY ---
 Public pages from sitemap:
