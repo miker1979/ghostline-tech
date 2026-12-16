@@ -40,6 +40,7 @@ function card(game) {
   const actions = element("div", "game-actions");
   actions.append(link("Explore game", game.url));
   if (game.download) actions.append(link("Download v" + game.version, game.download, true));
+  if (game.updateUrl) actions.append(link("Graveyard update", game.updateUrl, true));
   copy.append(element("span", "status", game.label), element("h3", "", game.title),
     element("p", "meta", game.genre + " · " + game.platform), element("p", "", game.description), actions);
   article.append(cover, copy);
@@ -47,7 +48,7 @@ function card(game) {
 }
 async function initialize() {
   try {
-    const response = await fetch("data/games.json");
+    const response = await fetch("data/games.json?v=20261216");
     if (!response.ok) throw new Error("Catalog unavailable");
     const games = await response.json();
     if (!Array.isArray(games) || !games.length) throw new Error("Catalog empty");
