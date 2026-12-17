@@ -43,7 +43,19 @@
         .btn-gold { background:var(--gold); border-color:var(--gold); color:#111!important; font-weight:800; }
         .btn-blood { background:var(--blood); border-color:var(--blood); color:#fff!important; font-weight:800; }
         .release-list li { margin-bottom:.65rem; }
-        .refresh-note { border-left:5px solid var(--blood); padding:1.25rem 1.5rem; border-radius:12px; background:rgba(142,23,48,.08); }
+        #roadmap { --ink:#182e46; --link:#124f92; --rule:#cbd6e1; background:#fff; border:1px solid var(--rule); border-left:5px solid var(--blood); border-radius:12px; padding:clamp(1rem,3vw,2rem); font-size:1.125rem; line-height:1.6; }
+        body.dark-mode #roadmap { --ink:#edf4ff; --link:#9ed2ff; --rule:#465970; background:#142337; }
+        #roadmap, #roadmap :is(h2,p,em,dt,dd,li) { color:var(--ink)!important; }
+        #roadmap h2 { font-size:1.6rem; font-weight:800; }
+        #roadmap p { max-width:65ch; font-size:inherit; }
+        #roadmap dl { display:grid; grid-template-columns:max-content 1fr; margin:1rem 0; }
+        #roadmap dt, #roadmap dd { border-top:1px solid var(--rule); margin:0; padding:.65rem 0; }
+        #roadmap dt { padding-right:2rem; font-weight:750; }
+        #roadmap ul { margin:0; padding-left:1.2em; }
+        #roadmap nav { display:flex; flex-wrap:wrap; gap:.6rem 1.6rem; }
+        #roadmap a { color:var(--link)!important; text-decoration:underline!important; text-underline-offset:.2em; font-weight:600; }
+        #roadmap a:hover, #roadmap a:focus { text-decoration-thickness:2px!important; }
+        @media(max-width:640px) { #roadmap dl { display:block; } #roadmap dt { padding-bottom:0; } #roadmap dd { border:0; padding-top:.15rem; } }
         body.dark-mode h1,body.dark-mode h2,body.dark-mode h3,body.dark-mode p,body.dark-mode li { color:#e8eef6; }
         body.light-mode .download h2, body.light-mode .download li, body.light-mode .download strong { color:#fff!important; }
         body.light-mode .download p { color:#cbd5e1!important; }
@@ -89,13 +101,20 @@
     <div class="col-md-6 col-lg-4 mb-4"><article class="feature"><h3>Study a position</h3><p>Import a FEN position, highlight legal moves and captures, or press F2 for a hint. Press F1 to open the guide.</p></article></div>
     <div class="col-md-6 col-lg-4 mb-4"><article class="feature"><h3>Play by standard rules</h3><p>Castle, capture en passant or promote a pawn. The game checks king safety and recognizes checkmate, stalemate and draw conditions.</p></article></div>
     <div class="col-md-6 col-lg-4 mb-4"><article class="feature"><h3>Return to a match</h3><p>Save a battle to your player profile and resume it later. Copy the move list from the Ghostline Tome to review your game.</p></article></div>
-  </div><div class="refresh-note"><strong>Full Game Roadmap</strong>
-  <p>The Forsaken Graveyard is only the beginning. Ghostline Chess will expand with additional immersive battlefields, each featuring its own atmosphere, environmental effects, soundscape, and visual identity.</p>
-  <p><strong>Currently available:</strong> The Forsaken Graveyard</p>
-  <p><strong>Next in development:</strong> The Ruined Cathedral</p>
-  <p>Additional environments, including The Arbiter’s Sanctuary, The Haunted Asylum, and The Infernal Crypt, are planned for future releases.</p>
+  </div><section id="roadmap" aria-labelledby="roadmap-title">
+  <h2 id="roadmap-title">Full Game Roadmap</h2>
+  <p>The Forsaken Graveyard is only the beginning. Each new battlefield will have its own lighting, atmospheric effects, and soundscape.</p>
+  <dl>
+    <dt>Available in the demo</dt><dd>The Forsaken Graveyard</dd>
+    <dt>Next in development</dt><dd>The Ruined Cathedral</dd>
+    <dt>Planned for later</dt><dd><ul><li>The Arbiter’s Sanctuary</li><li>The Haunted Asylum</li><li>The Infernal Crypt</li></ul></dd>
+  </dl>
   <p><em>Every battlefield tells a story. Every move awakens something.</em></p>
-  <a href="development-log.html#graveyard-demo-2026-12-17">Read the latest development update</a> &middot; <a href="ghostline-chess-development-log.html">Browse the project archive</a></div></div></section>
+  <nav aria-label="Chess development">
+    <a href="development-log.html#graveyard-demo-2026-12-17">Latest development update</a>
+    <a href="ghostline-chess-development-log.html">Project archive</a>
+  </nav>
+</section></div></section>
 </main>
 <footer class="site-footer"><div class="container"><div class="row">
     <div class="col-lg-5 mb-4 mb-lg-0"><img src="images/company_logo.png" alt="Ghostline Technology LLC" class="footer-logo"><p>Practical software, original interactive entertainment, and a disciplined path from prototype to product.</p></div>
