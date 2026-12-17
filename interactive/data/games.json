@@ -3,7 +3,7 @@
     "id": "ghostline-chess",
     "title": "Ghostline Chess",
     "status": "development",
-    "label": "In development · v1.3.7",
+    "label": "Free demo · v1.3.7",
     "genre": "Gothic strategy",
     "platform": "Windows x64",
     "cover": "../images/devlog/chess-immersive.webp",
@@ -11,7 +11,7 @@
     "description": "Lead the Saints or the Damned. Switch between Classic and Immersive views as the Arbiter collects captured souls in The Forsaken Graveyard.",
     "url": "../ghostline-chess.html",
     "version": "1.3.7",
-    "updateUrl": "../development-log.html#forsaken-graveyard-2026-12-15"
+    "updateUrl": "../development-log.html#graveyard-demo-2026-12-17"
   },
   {
     "id": "war-of-the-damned",
