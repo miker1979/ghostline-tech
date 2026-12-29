@@ -75,7 +75,7 @@
   </url>
   <url>
     <loc>https://ghostlinetech.com/services.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://ghostlinetech.com/reviews.html</loc>
@@ -94,5 +94,9 @@
   </url>
   <url>
     <loc>https://ghostlinetech.com/interactive/news.html</loc>
+  </url>
+  <url>
+    <loc>https://ghostlinetech.com/shop.html</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
 </urlset>

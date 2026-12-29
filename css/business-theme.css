@@ -203,7 +203,7 @@ body.business-page {
 .titanium-navigation .hidden {display:none!important;}
 .titanium-mobile-menu:not(.hidden) {display:block;}
 .titanium-brand-sub {display:block;}
-@media(min-width:80rem) {.titanium-desktop-links {display:flex;align-items:center;gap:1rem;} .titanium-menu-toggle,.titanium-mobile-menu {display:none!important;}}
+@media(min-width:88rem) {.titanium-desktop-links {display:flex;align-items:center;gap:1rem;} .titanium-menu-toggle,.titanium-mobile-menu {display:none!important;}}
 @media(max-width:30rem) {.titanium-brand-sub {display:none;} .titanium-nav-row {gap:.35rem;} .titanium-navigation #themeToggle {font-size:.75rem;padding:.35rem;} .titanium-navigation img {width:2.5rem;height:2.5rem;}}
 /* Preserve existing production content while migrating the homepage incrementally. */
 body.business-page.light-mode {background:linear-gradient(135deg,#b9c8d7,#e1e8ef);color:#172c46;}
